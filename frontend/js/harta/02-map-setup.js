@@ -69,6 +69,18 @@ let activeApvContour = null;
 let activeApvProtected = false;
 let pendingFocusApvId = null;
 
+function countyStyle(feature) {
+  const active = feature === state.county;
+  return {
+    color: active ? "#efc67d" : "#083e34",
+    weight: active ? 2.6 : 1.15,
+    fillColor: "#0B3D2E",
+    fillOpacity: state.county && !active ? 0.16 : 0,
+    opacity: active ? 0.98 : 0.77,
+    bubblingMouseEvents: false,
+  };
+}
+
 const borders = L.geoJSON(counties, {
   smoothFactor: 0.4,
   className: "county-border",
