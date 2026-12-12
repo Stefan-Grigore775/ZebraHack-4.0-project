@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Statistici și APV-uri · Green Eye</title>
+    <meta
+      name="description"
+      content="Hartă interactivă și analiză a tăierilor de lemn prevăzute pentru 2026 (APV-uri) în raport cu zonele protejate din România: Natura 2000, parcuri naționale și naturale, păduri virgine și situri UNESCO."
+    />
+
+    <meta name="theme-color" content="#DAD2BC" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="./css/theme.css" />
+
+    <!-- App Styles & Scripts (100% Vanilla HTML/CSS/JS) -->
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script src="./js/green-eye.js" defer></script>
+    <script src="./js/config.js" defer></script>
+    <script src="./scripts/main.js" defer></script>
+  </head>
+  <body>
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <a href="./index.html" class="brand" aria-label="Green Eye – Acasă">
+            <span class="nav-eye" data-green-eye data-state="open" data-gaze="0" aria-hidden="true">
+              <svg data-eye-sprite viewBox="1085.2 155 517.6 430" focusable="false">
+                <image href="./assets/green-eye-positions.png" width="2688" height="1512" preserveAspectRatio="none" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong class="green-eye-wordmark">Green Eye</strong>
+              <small>Pădurile, sub ochii noștri.</small>
+            </span>
+          </a>
+
+          <div class="page-dropdown" id="page-dropdown">
+            <button type="button" class="page-dropdown-btn" id="page-dropdown-btn"
+              aria-expanded="false" aria-controls="page-dropdown-menu" aria-label="Secțiuni">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+              <span>Secțiuni</span>
+              <span class="page-dropdown-chevron" aria-hidden="true">▼</span>
+            </button>
+            <nav class="page-dropdown-menu" id="page-dropdown-menu" aria-label="Secțiuni">
+              <a href="#intro" class="page-dropdown-item" aria-label="Introducere">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.3"/></svg>
+                <span>Introducere</span>
+              </a>
+              <a href="#harta" class="page-dropdown-item" aria-label="Hartă interactivă">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m2 5 7-3 6 3 7-3v17l-7 3-6-3-7 3ZM9 2v17M15 5v17"/></svg>
+                <span>Hartă interactivă</span>
+              </a>
+              <a href="#statistici" class="page-dropdown-item" aria-label="Statistici naționale">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 19v-8m7 8V4m7 15v-6M2 20h20"/></svg>
+                <span>Statistici naționale</span>
+              </a>
+              <a href="#lista-apv" class="page-dropdown-item" aria-label="Listă APV-uri">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h12M9 12h12M9 18h12M3 6h1m-1 6h1m-1 6h1"/></svg>
+                <span>Listă APV-uri</span>
+              </a>
+            </nav>
+          </div>
+        </div>
+
+        <nav class="page-nav" aria-label="Navigare principală">
+          <a href="./index.html" aria-label="Acasă">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10Z"/></svg><span>Acasă</span>
+          </a>
+          <a href="./statistici.html" aria-label="Statistici" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V10m6 9V5m6 14v-7m6 7H2"/></svg><span>Statistici</span>
+          </a>
+          <a href="./predictii.html" aria-label="Predicții">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Zm7 13 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg><span>Predicții</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Global Alert / Status Banner -->
+    <div id="global-banner" class="global-banner" role="status" aria-live="polite" hidden>
+      <div class="container banner-inner">
+        <span id="global-banner-text"></span>
+        <button type="button" id="global-banner-close" aria-label="Închide notificarea">×</button>
+      </div>
+    </div>
+
+    <main>
+      <!-- 1. INTRODUCERE -->
+      <section id="intro" class="section hero-section">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1>Unde sunt prevăzute tăieri în 2026 și ce zone protejate ating?</h1>
+            <p class="lead">
+              Această aplicație suprapune pe aceeași hartă <strong>Actele de Punere în Valoare (APV)</strong>
+              prevăzute pentru anul 2026 cu <strong>ariile protejate</strong> din România
+              (Natura 2000, zonarea internă a parcurilor, păduri virgine, situri UNESCO).
+            </p>
+            <div class="hero-actions">
+              <a href="#harta" class="btn btn-primary">Deschide harta interactivă</a>
+              <a href="#statistici" class="btn btn-secondary">Vezi statisticile naționale</a>
+            </div>
+          </div>
+
+          <div class="hero-cards">
+            <article class="info-card">
+              <h3>161.572 APV-uri în total</h3>
+              <p>
+                Datele includ ocolul silvic, felul tăierii, natura produsului, volumul (m³) și tipul
+                proprietarului, iar pentru 57% dintre ele și speciile arborilor.
+              </p>
+            </article>
+            <article class="info-card accent">
+              <h3>25.573 APV-uri localizate exact</h3>
+              <p>
+                Pentru pădurile statului avem conturul unităților amenajistice. API-ul a calculat
+                exact ce zone protejate ating și ce procent din suprafață se află în fiecare.
+              </p>
+            </article>
+            <article class="info-card warn">
+              <h3>Ce nu se poate verifica exact</h3>
+              <p>
+                Pădurile private apar intenționat doar la nivel de <strong>ocol silvic</strong>
+                (pentru protejarea datelor proprietarilor persoane fizice), deci nu li se poate
+                determina suprapunerea exactă cu zonele protejate.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. HARTĂ INTERACTIVĂ -->
+      <section id="harta" class="section map-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Hartă interactivă 3D: Tăieri 2026 &amp; Zone Protejate</h2>
+              <p class="section-subtitle">
+                Apăsați pe un județ pentru a explora APV-urile localizate și straturile protejate, trageți harta pentru a o roti în 3D
+                sau dați clic pe un pilon APV pentru fișa completă și conturul 3D.
+              </p>
+            </div>
+            <div class="map-section-actions">
+              <button type="button" id="btn-map-fullscreen" class="btn btn-secondary btn-sm">
+                Ecran complet
+              </button>
+              <a href="./frontend/harta.html" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">
+                Deschide separat ↗
+              </a>
+            </div>
+          </div>
+
+          <!-- Embedded 3D Interactive Map (imported from claudiu branch & adapted to 3D) -->
+          <div class="map-embed-shell" id="map-embed-shell">
+            <iframe
+              id="interactive-map-frame"
+              class="map-embed-frame"
+              src="./frontend/harta.html?embed=1"
+              title="Hartă interactivă 3D: Tăieri 2026 și Zone Protejate"
+              loading="eager"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. FILTRE & STATISTICI NAȚIONALE -->
+      <section id="statistici" class="section stats-section">
+        <div class="container">
+          <!-- Controls & Filters -->
+          <div class="map-controls">
+            <div class="filter-group">
+              <label for="filter-fel">Fel tăiere</label>
+              <select id="filter-fel">
+                <option value="">Toate felurile</option>
+                <option value="progresive">Tăieri progresive</option>
+                <option value="accidentale">Produse accidentale</option>
+                <option value="rarituri">Rărituri</option>
+                <option value="conservare">Tăieri de conservare</option>
+                <option value="rase">Tăieri rase</option>
+                <option value="crang">Tăieri în crâng</option>
+                <option value="succesive">Tăieri succesive</option>
+                <option value="gradinarite">Tăieri grădinărite</option>
+                <option value="curatiri">Curățiri</option>
+                <option value="igiena">Igienă</option>
+                <option value="afara_ff">În afara fondului forestier</option>
+                <option value="neamenajat">Fond neamenajat</option>
+                <option value="pomi_craciun">Pomi de Crăciun</option>
+                <option value="altele">Altele</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-judet">Județ</label>
+              <select id="filter-judet">
+                <option value="">Toate județele</option>
+              </select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-ocol">Ocol silvic</label>
+              <select id="filter-ocol" disabled>
+                <option value="">Toate ocoalele</option>
+              </select>
+            </div>
+
+            <div class="filter-actions">
+              <button type="button" id="btn-apply-filters" class="btn btn-primary">
+                Aplică filtre
+              </button>
+              <button type="button" id="btn-reset-filters" class="btn btn-secondary">
+                Resetează
+              </button>
+            </div>
+          </div>
+
+          <div class="section-header">
+            <div>
+              <h2 id="stats-heading">Imagine de ansamblu la nivel național</h2>
+              <p class="section-subtitle">
+                Volumul de lemn prevăzut pentru tăiere în 2026 în fiecare tip de zonă protejată și
+                proporția datelor care pot fi verificate spațial.
+              </p>
+            </div>
+            <button type="button" id="btn-refresh-stats" class="btn btn-secondary btn-sm">
+              Reîncarcă statistici
+            </button>
+          </div>
+
+          <div id="stats-loading" class="state-box" hidden>
+            <span class="spinner"></span> Se încarcă statisticile naționale...
+          </div>
+          <div id="stats-error" class="state-box error" hidden></div>
+
+          <div class="kpi-grid" id="kpi-grid">
+            <div class="kpi-card">
+              <span class="kpi-label">Total APV-uri 2026</span>
+              <strong class="kpi-value" id="kpi-total-apv">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Localizate exact (păduri stat)</span>
+              <strong class="kpi-value" id="kpi-localizate">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Doar la nivel de ocol (neverificabile)</span>
+              <strong class="kpi-value" id="kpi-nelocalizate">—</strong>
+            </div>
+            <div class="kpi-card">
+              <span class="kpi-label">Volum total prevăzut</span>
+              <strong class="kpi-value" id="kpi-volum-total">—</strong>
+            </div>
+          </div>
+
+          <div class="charts-grid">
+            <div class="chart-card">
+              <h3>Volum de lemn (m³) pe tip de zonă protejată</h3>
+              <div class="chart-box">
+                <canvas id="chart-volum-zone"></canvas>
+              </div>
+            </div>
+            <div class="chart-card">
+              <h3>Verificabilitate spațială a APV-urilor</h3>
+              <div class="chart-box">
+                <canvas id="chart-verificabilitate"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. LISTĂ APV-URI -->
+      <section id="lista-apv" class="section list-section">
+        <div class="container">
+          <div class="section-header">
+            <div>
+              <h2>Listă APV-uri filtrate</h2>
+              <p class="section-subtitle">
+                Rezultate din API conform filtrelor active. Dați clic pe un rând pentru a deschide fișa completă.
+              </p>
+            </div>
+            <div class="pagination-controls">
+              <button type="button" id="btn-prev-page" class="btn btn-secondary btn-sm" disabled>
+                ← Anterior
+              </button>
+              <span id="page-indicator">Pagina 1</span>
+              <button type="button" id="btn-next-page" class="btn btn-secondary btn-sm">
+                Următor →
+              </button>
+            </div>
+          </div>
+
+          <div id="list-loading" class="state-box" hidden>
+            <span class="spinner"></span> Se încarcă lista de APV-uri...
+          </div>
+          <div id="list-error" class="state-box error" hidden></div>
+          <div id="list-empty" class="state-box" hidden>
+            Nu există APV-uri care să corespundă filtrelor selectate.
+          </div>
+
+          <div class="table-responsive">
+            <table class="apv-table" id="apv-table">
+              <thead>
+                <tr>
+                  <th>ID / Nr. APV</th>
+                  <th>Ocol silvic</th>
+                  <th>Fel tăiere</th>
+                  <th>Volum (m³)</th>
+                  <th>Zone protejate atinse</th>
+                  <th>Acțiune</th>
+                </tr>
+              </thead>
+              <tbody id="apv-table-body"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- APV DETAIL DRAWER / MODAL -->
+    <aside
+      id="apv-drawer"
+      class="apv-drawer"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="drawer-title"
+      hidden
+    >
+      <div class="drawer-backdrop" id="drawer-backdrop"></div>
+      <div class="drawer-panel">
+        <header class="drawer-header">
+          <div>
+            <span class="eyebrow">Fișă APV 2026</span>
+            <h2 id="drawer-title">APV #—</h2>
+          </div>
+          <button type="button" id="drawer-close" class="btn-icon" aria-label="Închide fișa">
+            ×
+          </button>
+        </header>
+
+        <div id="drawer-loading" class="state-box" hidden>
+          <span class="spinner"></span> Se încarcă fișa APV-ului...
+        </div>
+        <div id="drawer-error" class="state-box error" hidden></div>
+
+        <div id="drawer-content" class="drawer-content" hidden>
+          <div class="detail-grid" id="drawer-meta"></div>
+
+          <div class="detail-block">
+            <h3>Zone protejate atinse &amp; Reguli aplicabile</h3>
+            <div id="drawer-zones"></div>
+            <p class="legal-disclaimer">
+              <strong>Notă:</strong> Regulile afișate pentru fiecare tip de zonă protejată sunt
+              orientative și <strong>nu au valoare juridică</strong>.
+            </p>
+          </div>
+
+          <div class="detail-block">
+            <h3>Specii prevăzute la tăiere</h3>
+            <div id="drawer-species"></div>
+          </div>
+
+          <div class="drawer-actions">
+            <button type="button" id="btn-center-apv" class="btn btn-primary" hidden>
+              Centrează pe hartă
+            </button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>
+          <strong>Green Eye</strong> · Proiect ZebraHack 4.0 · Date furnizate prin API-ul
+          <code>zebrahack.iqnox.tech</code>.
+        </p>
+        <p class="footer-note">
+          Regulile pentru zonele protejate sunt orientative și nu au valoare juridică.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>

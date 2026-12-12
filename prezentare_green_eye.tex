@@ -1,0 +1,275 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+
+\usepackage{fontspec}
+\usepackage{polyglossia}
+\setdefaultlanguage{romanian}
+\setmainfont{Latin Modern Sans}
+\setsansfont{Latin Modern Sans}
+\usepackage{xcolor}
+\usepackage{tabularx}
+\usepackage{listings}
+
+\definecolor{forest}{HTML}{173D2B}
+\definecolor{leaf}{HTML}{3E7654}
+\definecolor{mint}{HTML}{E8F0E8}
+\definecolor{cream}{HTML}{F7F5EF}
+\definecolor{ink}{HTML}{26332B}
+\definecolor{gold}{HTML}{D89B3C}
+\definecolor{muted}{HTML}{647267}
+
+\usetheme{default}
+\setbeamercolor{normal text}{fg=ink,bg=cream}
+\setbeamercolor{frametitle}{fg=forest,bg=cream}
+\setbeamercolor{structure}{fg=leaf}
+\setbeamercolor{block title}{fg=white,bg=forest}
+\setbeamercolor{block body}{fg=ink,bg=mint}
+\setbeamercolor{alerted text}{fg=gold}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{itemize item}{\color{leaf}\small$\blacktriangleright$}
+\setbeamertemplate{itemize subitem}{\color{gold}\scriptsize$\bullet$}
+\setbeamertemplate{frametitle}{%
+  \vspace{0.35em}\insertframetitle\par
+  \vspace{0.2em}{\color{gold}\rule{0.12\linewidth}{1.2pt}}\vspace{0.2em}
+}
+\setbeamertemplate{footline}{%
+  \leavevmode
+  \hbox{%
+    \begin{beamercolorbox}[wd=.78\paperwidth,ht=2.6ex,dp=1.1ex,leftskip=1em]{author in head/foot}%
+      \color{muted}\scriptsize Green Eye \hspace{0.7em}|\hspace{0.7em} ZebraHack 2026
+    \end{beamercolorbox}%
+    \begin{beamercolorbox}[wd=.22\paperwidth,ht=2.6ex,dp=1.1ex,rightskip=1em plus1fil]{date in head/foot}%
+      \color{muted}\scriptsize\insertframenumber/8
+    \end{beamercolorbox}%
+  }
+}
+\setbeamersize{text margin left=0.65cm,text margin right=0.65cm}
+\setlength{\parskip}{0.35em}
+\hypersetup{colorlinks=true,linkcolor=leaf,urlcolor=leaf}
+
+\newcommand{\stat}[2]{%
+  \begin{beamercolorbox}[rounded=true,sep=0.8em,center,wd=\linewidth]{block body}
+    {\color{forest}\LARGE\bfseries #1}\\[-0.1em]
+    {\small #2}
+  \end{beamercolorbox}
+}
+\newcommand{\smalllabel}[1]{{\color{leaf}\bfseries\small #1}}
+\newcommand{\topiclink}[2]{\hyperlink{#1}{\beamerbutton{#2}}}
+
+\title{Green Eye}
+\subtitle{Pădurile, sub ochii noștri}
+\author{Filip Claudiu-Andrei \and Grigore Ștefan \and Proteasa Paul-Eduard \and Leonte Mihai-Ovidiu}
+\date{ZebraHack 2026}
+
+\begin{document}
+
+\begin{frame}[plain]
+  \vspace{0.7cm}
+  {\color{leaf}\small ZEBRAHACK 2026 \hfill PREZENTARE · 6–7 MINUTE}
+  \vspace{0.65cm}
+
+  {\color{forest}\Huge\bfseries Green Eye}\\[0.3em]
+  {\color{muted}\Large Pădurile, sub ochii noștri.}\\[0.9em]
+  {\color{ink}\large Tăieri planificate și zone protejate,\\
+  explorate împreună pe hartă.}
+
+  \vfill
+  \begin{beamercolorbox}[rounded=true,sep=0.7em,wd=\linewidth]{block body}
+    \small
+    Filip Claudiu-Andrei \quad|\quad Grigore Ștefan\\
+    Proteasa Paul-Eduard \quad|\quad Leonte Mihai-Ovidiu
+  \end{beamercolorbox}
+  \vspace{0.45cm}
+\end{frame}
+
+\begin{frame}{Cuprins}
+  \hypertarget{cuprins}{}
+  \begin{columns}[T,onlytextwidth]
+    \column{0.57\textwidth}
+      \large
+      \begin{enumerate}
+        \item \topiclink{problema}{Problema și miza}
+        \item \topiclink{harta}{Harta interactivă}
+        \item \topiclink{analiza}{Statistici și explorare}
+        \item \topiclink{predictii}{Predicții pe județe}
+        \item \topiclink{structura}{Structura proiectului}
+      \end{enumerate}
+    \column{0.39\textwidth}
+      \begin{block}{Ideea într-o propoziție}
+        Facem datele despre APV-uri mai ușor de explorat și arătăm clar unde pot fi verificate spațial — și unde nu.
+      \end{block}
+      \vspace{0.2em}
+      \smalllabel{Repere pentru 2026}\\
+      \stat{161.572}{APV-uri în setul național}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Problema: multe date, vizibilitate incompletă}
+  \hypertarget{problema}{}
+  \small
+  \begin{columns}[T,onlytextwidth]
+    \column{0.48\textwidth}
+      {\Large\color{forest}\bfseries Cum vedem ce tăieri planificate ating zone protejate?}
+      \vspace{0.4em}
+      \begin{itemize}
+        \item Informațiile despre tăieri și ariile protejate sunt greu de pus în context împreună.
+        \item Fără localizare pe parcelă, o suprapunere exactă nu poate fi verificată.
+        \item O hartă aparent goală nu înseamnă neapărat că nu există tăieri planificate.
+      \end{itemize}
+    \column{0.48\textwidth}
+      \stat{25.573}{APV-uri localizate exact, cu contur de parcelă}
+      \vspace{0.45em}
+      \stat{135.999}{APV-uri disponibile doar la nivel de ocol silvic}
+      \vspace{0.5em}
+      {\scriptsize Datele agregate descriu planificări pentru 2026; ele nu dovedesc că lucrările au avut loc.}
+  \end{columns}
+  \vspace{0.35em}
+  \begin{beamercolorbox}[rounded=true,sep=0.5em,wd=\linewidth]{block body}
+    \small\centering
+    Green Eye aduce pe aceeași interfață datele disponibile și face vizibilă limita verificării.
+  \end{beamercolorbox}
+\end{frame}
+
+\begin{frame}{Harta interactivă: de la țară la APV}
+  \hypertarget{harta}{}
+  \begin{columns}[T,onlytextwidth]
+    \column{0.52\textwidth}
+      \begin{block}{Explorare geografică}
+        \begin{itemize}
+          \item Selectare și căutare după județ; navigare pe hartă în 2D și 3D.
+          \item Straturi pentru Natura 2000, parcuri și zonare, păduri virgine și UNESCO.
+          \item Filtrare, gruparea punctelor APV și deschiderea fișei unui rezultat.
+          \item Fișa indică volumul, speciile și zonele protejate intersectate, când datele permit.
+        \end{itemize}
+      \end{block}
+    \column{0.44\textwidth}
+      {\color{forest}\Large\bfseries Cum se folosește?}
+      \vspace{0.35em}
+      \begin{enumerate}
+        \item Alegi zona de interes.
+        \item Activezi straturile relevante și filtrezi.
+        \item Selectezi un APV pentru detalii și context.
+      \end{enumerate}
+      \vspace{0.25em}
+      {\small\color{muted}Harta este disponibilă și separat, pe tot ecranul.}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Statistici: imaginea de ansamblu și detaliul}
+  \hypertarget{analiza}{}
+  \begin{columns}[T,onlytextwidth]
+    \column{0.47\textwidth}
+      {\color{forest}\Large\bfseries Pagina „Statistici”}
+      \begin{itemize}
+        \item Indicatori naționali: total APV-uri, localizare și volum estimat.
+        \item Grafice despre volumele din zone protejate și verificabilitatea spațială.
+        \item Filtre după județ, ocol silvic și felul tăierii.
+      \end{itemize}
+    \column{0.47\textwidth}
+      {\color{forest}\Large\bfseries De la agregat la fișă}
+      \begin{itemize}
+        \item Listă de APV-uri filtrate, cu paginare.
+        \item Fișă cu metadate, specii și suprapuneri raportate.
+        \item Buton de centrare pe hartă pentru APV-urile localizabile.
+      \end{itemize}
+  \end{columns}
+  \vspace{0.35em}
+  \begin{beamercolorbox}[rounded=true,sep=0.55em,wd=\linewidth]{block body}
+    \small\centering
+    Beneficiu: utilizatorul poate trece de la tendințe naționale la un caz concret fără să piardă contextul.
+  \end{beamercolorbox}
+\end{frame}
+
+\begin{frame}{Predicții: scenarii orientative pe județe}
+  \hypertarget{predictii}{}
+  \begin{columns}[T,onlytextwidth]
+    \column{0.50\textwidth}
+      \begin{block}{Ce oferă pagina}
+        \begin{itemize}
+          \item Hartă interactivă a județelor, cu vizualizare 3D.
+          \item Selectarea unui județ și a unui an de prognoză.
+          \item Scenarii: regresie OLS Eurostat, tăieri intense și regenerare.
+          \item Volum estimat, comparație vizuală și grafic cu tendința.
+        \end{itemize}
+      \end{block}
+    \column{0.46\textwidth}
+      {\color{forest}\Large\bfseries Cum interpretăm?}
+      \begin{itemize}
+        \item Modelul liniar este construit din seria Eurostat privind recoltările de lemn și raportat la fondul forestier al județului.
+        \item Scenariile ajută la explorarea unor posibile evoluții, nu sunt certitudini.
+      \end{itemize}
+      \vspace{0.25em}
+      {\small\color{muted}Estimările nu înlocuiesc datele oficiale sau analiza de specialitate.}
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Structura proiectului}
+  \hypertarget{structura}{}
+  \begin{columns}[T,onlytextwidth]
+    \column{0.49\textwidth}
+      \begin{beamercolorbox}[rounded=true,sep=0.65em,wd=\linewidth]{block body}
+        {\fontsize{7}{8}\selectfont\ttfamily
+        proiect/\\
+        |-- index.html\\
+        |-- statistici.html\\
+        |-- predictii.html\\
+        |-- assets/\\
+        |   +-- imagini, logo, icons/\\
+        |-- css/\\
+        |   +-- theme.css, global.css, index.css\\
+        |-- styles/\\
+        |   +-- main.css\\
+        |-- js/\\
+        |   +-- config.js, app.js, green-eye.js\\
+        +-- scripts/\\
+            +-- main.js, predictii.js\\
+            +-- date agregate JSON
+        }
+      \end{beamercolorbox}
+    \column{0.49\textwidth}
+      \begin{beamercolorbox}[rounded=true,sep=0.65em,wd=\linewidth]{block body}
+        {\fontsize{7}{8}\selectfont\ttfamily
+        proiect/frontend/\\
+        |-- harta.html, harta.css\\
+        |-- api.js\\
+        |-- data/\\
+        |   +-- contururi județe și relief\\
+        |-- vendor/\\
+        |   +-- Leaflet, font local\\
+        +-- js/harta/\\
+            +-- 01-utils.js\\
+            +-- 02-map-setup.js\\
+            +-- 03-panel.js\\
+            +-- 04-points.js\\
+            +-- 05-layers.js\\
+            +-- 06-bootstrap.js\\
+            +-- 07-relief-3d.js\\
+            +-- 08-start.js
+        }
+      \end{beamercolorbox}
+  \end{columns}
+  \vspace{0.3em}
+  {\scriptsize\color{muted}HTML + CSS + JavaScript vanilla; fără pas de build. Datele sunt accesate prin API-ul ZebraHack.}
+\end{frame}
+
+\begin{frame}[plain]
+  \vspace{0.65cm}
+  {\color{leaf}\small CONCLUZIE}
+  \vspace{0.5cm}
+
+  {\color{forest}\Huge\bfseries Transparență,\\
+  cu limitele la vedere.}
+
+  \vspace{0.65cm}
+  {\large Green Eye leagă harta, statisticile și scenariile într-un singur loc —\\
+  pentru a sprijini explorarea și întrebările informate despre păduri.}
+
+  \vfill
+  \begin{beamercolorbox}[rounded=true,sep=0.7em,wd=\linewidth]{block body}
+    \small
+    Filip Claudiu-Andrei \quad|\quad Grigore Ștefan\\
+    Proteasa Paul-Eduard \quad|\quad Leonte Mihai-Ovidiu
+  \end{beamercolorbox}
+  \vspace{0.45cm}
+\end{frame}
+
+\end{document}

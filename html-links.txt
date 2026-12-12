@@ -1,0 +1,77 @@
+Lista completă a linkurilor și website-urilor utile menționate în cursurile atașate (inclusiv **TW_UIUX.pdf**), grupate pe categorii și funcționalități:
+
+---
+
+### 1. Website-uri premiate, portofolii & animații avansate (Inspirație & Feature-uri unice)
+* **SHIFTMADE (`shiftmade.com`)** – Website-ul agenției românești SHIFT, premiat internațional (Awwwards Honors, CSS Design Awards – *Best UX/UI/Innovation*, FWA of the Day), axat pe storytelling vizual, navigație inovatoare și experiență de utilizare.
+* **Techne Furniture (`https://technefurniture.com/`)** – Menționat atât în prezentarea TW UI/UX ca exemplu de **configurator e-commerce** (personalizare de la zero a mobilierului), cât și în cursurile de CSS pentru **animații CSS**.
+* **ISRA Design (`isradesign.com`)** – Proiect premiat internațional (Awwwards Honors, Romanian Property Awards), prezentat ca exemplu pentru layout-ul de prezentare, previzualizările de proiecte și navigarea pe secțiuni (*section scroll*).
+* **Vide Infra (`https://videinfra.com/`)** – Referință din curs pentru **animații CSS**.
+* **Awwwards – CSS & JS Animations (`https://www.awwwards.com/awwwards/collections/css-js-animations/`)** – Colecție de website-uri cu animații și interacțiuni avansate realizate în CSS și JavaScript.
+* **CSS Zen Garden (`https://www.csszengarden.com/` și `https://www.csszengarden.com/pages/alldesigns/`)** – Demonstrează cum exact același cod HTML poate genera layout-uri și designuri complet diferite doar prin modificarea fișierului CSS.
+* **Portofolii de referință din curs:**
+  * `https://dennissnellenberg.com/`
+  * `https://constancesouville.com/`
+  * `https://olhauzhykova.com/`
+  * `https://salcosta.dev/`
+  * `https://danmall.com/` și `https://elliotjaystocks.com/work`
+* **Platforme de idei & provocări:** **Dribbble** (`https://dribbble.com/`) pentru inspirație vizuală și **Frontend Mentor** (`https://www.frontendmentor.io/challenges`) pentru provocări practice de front-end.
+
+---
+
+### 2. Micro-interacțiuni, Loaders & Generatoare UI
+* **CSS Loaders (`https://cssloaders.github.io/`)** – Colecție de animări pentru indicatori de încărcare (*loading indicators*) realizate în CSS pur.
+* **CSS3 Button Generator (`https://css3buttongenerator.com`)** – Generator vizual pentru stilizarea butoanelor.
+* **Referințe video pentru animații și micro-interacțiuni:** *Micro-interactions* (`https://www.youtube.com/watch?v=jgrkV_hJdJw`) și *Award Animations* (`https://www.youtube.com/watch?v=PkADl0HubMY`).
+
+---
+
+### 3. Culori, Contrast & Accesibilitate vizuală
+* **Color Hunt (`https://colorhunt.co/`)** – Colecție de palete cromatice.
+* **Color Scheme Designer (`colorschemedesigner.com`)** – Instrument pentru alegerea și combinarea culorilor pe baza cercului cromatic.
+* **Accessible Colors (`https://accessible-colors.com/`)** și **AudioEye Color Contrast Checker (`https://www.audioeye.com/color-contrast-checker/`)** – Instrumente pentru verificarea contrastului și a lizibilității textului față de fundal.
+* **Coblis (`https://www.color-blindness.com/coblis-color-blindness-simulator/`)** și **Adobe Color Accessibility (`https://color.adobe.com/create/color-accessibility`)** – Simulatoare pentru testarea accesibilității culorilor în cazul persoanelor cu daltonism.
+* **Color Theory Cheat Sheet (`https://drawpaintacademy.com/wp-content/uploads/2020/12/Color-Theory-Cheat-Sheet-for-Beginners-min.pdf`)** – Ghid rapid pentru teoria culorilor.
+
+---
+
+### 4. Tipografie, Iconițe & Conținut media
+* **Google Fonts (`https://fonts.google.com/`)**, **Fontshare (`https://www.fontshare.com/`)** și **CSS Font Stack (`Cssfontstack.com`)** – Biblioteci pentru fonturi web și stive de fonturi (*font stacks*).
+* **Google Fonts Pairings (`https://uxhints.com/wp-content/uploads/10_google_fonts_pairings_uxhints.com_.pdf`)** – Ghid cu perechi de fonturi compatibile.
+* **Bootstrap Icons (`https://icons.getbootstrap.com/`)** – Bibliotecă de iconițe și componente.
+* **Flaticon (`https://Flaticon.com`)** și **Giphy (`https://giphy.com/`)** – Resurse pentru imagini, iconițe și GIF-uri.
+* **Lorem Ipsum (`https://loremipsum.io`)** – Generator de text demonstrativ.
+
+---
+
+### 5. Layout (Flexbox, CSS Grid), Validare & Testare
+* **Flexbox:**
+  * Ghid interactiv Josh W. Comeau (`https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/`)
+  * Curs video *What The Flexbox?!* (`https://flexbox.io/`)
+  * CSS-Tricks Guide to Flexbox (`https://css-tricks.com/snippets/css/a-guide-to-flexbox/#flexbox-background`)
+  * Yoksel Flex Cheatsheet (`https://yoksel.github.io/flex-cheatsheet/`)
+* **CSS Grid:**
+  * **CSS Grid Garden** – joc interactiv în limba română (`https://cssgridgarden.com/#ro`)
+  * Curs video CSS Grid (`https://cssgrid.io/`) și `https://learncssgrid.com/`
+  * CSS-Tricks Complete Guide to Grid (`https://css-tricks.com/snippets/css/complete-guide-grid/`)
+  * Yoksel Grid Cheatsheet (`https://yoksel.github.io/grid-cheatsheet/`)
+* **Learn CSS Layout (`https://learnlayout.com/`)** – Tutorial dedicat tehnicilor de layout.
+* **Testare și Validare:**
+  * **Can I Use (`https://caniuse.com/`)** – Verificarea suportului în browsere pentru funcționalități HTML/CSS/JS.
+  * **W3C HTML Markup Validator (`https://validator.w3.org/`)** – Validarea structurii HTML.
+  * **Chrome DevTools (`https://developer.chrome.com/docs/devtools/`)** – Documentația pentru inspectare și depanare.
+
+---
+
+### 6. Articole UI/UX, Accesibilitate & API
+* **Nielsen Norman Group (NN/g):**
+  * *Keyboard Accessibility* (`https://www.nngroup.com/articles/keyboard-accessibility/`)
+  * *The Aesthetic-Usability Effect* (`https://www.nngroup.com/articles/aesthetic-usability-effect/`)
+  * *How Little Do Users Read?* (`https://www.nngroup.com/articles/how-little-do-users-read/`)
+  * *The Definition of User Experience* (`https://www.nngroup.com/articles/definition-user-experience/`)
+* **Accesibilitate & Focus:** `https://web.dev/focus/`, `https://allyjs.io/data-tables/focusable.html` și standardul WCAG pentru dimensiunea țintelor clicabile (`https://www.w3.org/WAI/WCAG21/Understanding/target-size.html`).
+* **Long Scrolling (`https://uxplanet.org/best-practices-for-long-scrolling-256ffbd7aa12`)** – Bune practici pentru indiciile vizuale de derulare.
+* **Resilient Web Design (`https://resilientwebdesign.com/chapter6/`)** – Principii de design web și separarea responsabilităților.
+* **APILayer Currency Data API (`https://apilayer.com/marketplace/currency_data-api`)** – Exemplul de API folosit la curs pentru integrarea datelor JSON în timp real cu `fetch()`.
+
+✨ Dacă vrei, putem analiza împreună cum să aplici câteva dintre aceste tehnici (cum ar fi regula 60-30-10, micro-interacțiunile CSS sau layout-ul de tip dashboard) direct în proiectul tău de astăzi!

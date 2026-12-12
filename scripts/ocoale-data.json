@@ -1,0 +1,2089 @@
+﻿{
+    "Alba":  {
+                 "directie":  "alba",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul Silvic Sapcea Cugir R.A.",
+                                    "cheie":  "sapcea-cugir-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Muntele Mare S.R.L.",
+                                    "cheie":  "muntele-mare"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Iezarul Trascau S.R.L.",
+                                    "cheie":  "iezarul-trascau"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Sebes   Ocolul silvic Blaj",
+                                    "cheie":  "sebes-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Valea Ariesului",
+                                    "cheie":  "valea-ariesului"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Valea Ampoiului",
+                                    "cheie":  "valea-ampoiului"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Sebes R.A.",
+                                    "cheie":  "sebes-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Abrud R.A.",
+                                    "cheie":  "abrud-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul silivic Alba Iulia",
+                                    "cheie":  "alba-iulia"
+                                },
+                                {
+                                    "label":  "Ocolu silvic Aiud",
+                                    "cheie":  "aiud"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Cascade Empire S.R.L.\nOcolul silvic Greengold Vest S.R.L.",
+                                    "cheie":  "greengold-vest-s-r-l"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Horea Apuseni R.A.            S.C. Ocolul Silvic Horea Apuseni S.R.L.",
+                                    "cheie":  "horea-apuseni-s-r-l"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Girda",
+                                    "cheie":  "girda"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Cugir",
+                                    "cheie":  "cugir"
+                                }
+                            ]
+             },
+    "Arad":  {
+                 "directie":  "arad",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul silvic Radna",
+                                    "cheie":  "radna"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Savirsin",
+                                    "cheie":  "savirsin"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Piatra Cerbului RA",
+                                    "cheie":  "piatra-cerbului-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Privat Codrii Zarandului S.R.L.",
+                                    "cheie":  "privat-codrii-zarandului-s-r-l"
+                                },
+                                {
+                                    "label":  "Regia Publica Locala Ocolul Silvic Valea Muresului R.A.",
+                                    "cheie":  "r-p-l-valea-muresului-r-a"
+                                },
+                                {
+                                    "label":  "RPL Ocolul Silvic Zarandul RA",
+                                    "cheie":  "zarandul-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Sebis Moneasa",
+                                    "cheie":  "sebis-moneasa"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Valea Mare",
+                                    "cheie":  "valea-mare-ar"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Lipova",
+                                    "cheie":  "lipova"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Beliu",
+                                    "cheie":  "beliu"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Codrii iancului SRL",
+                                    "cheie":  "codrii-iancului-s-r-l"
+                                },
+                                {
+                                    "label":  "Ocolul Regal Savarsin S.R.L.",
+                                    "cheie":  "ocolul-regal-savarsin-s-r-l"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Barzava",
+                                    "cheie":  "barzava"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Gurahont",
+                                    "cheie":  "gurahont"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Iuliu Moldovan",
+                                    "cheie":  "iuliu-moldovan"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Cris",
+                                    "cheie":  "cris"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Dumbrava RA",
+                                    "cheie":  "dumbrava-r-a"
+                                }
+                            ]
+             },
+    "Argeș":  {
+                  "directie":  "arges",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul Silvic Poiana Cerbului",
+                                     "cheie":  "poiana-cerbului"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Privat Dragoslavele",
+                                     "cheie":  "privat-dragoslavele"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Musatesti",
+                                     "cheie":  "musatesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Papusa Rucar",
+                                     "cheie":  "papusa-rucar"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Topoloveni",
+                                     "cheie":  "topoloveni"
+                                 },
+                                 {
+                                     "label":  "Ocolulk silvic Domnesti",
+                                     "cheie":  "domnesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Privat Stejarii Muscelului S.R.L.",
+                                     "cheie":  "privat-stejarii-muscelului-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Suici",
+                                     "cheie":  "suici"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Campulung",
+                                     "cheie":  "campulung"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Codrii Verzi ai Argesului S.R.L.",
+                                     "cheie":  "codrii-verzi-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvci Vidraru",
+                                     "cheie":  "vidraru"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Aninoasa",
+                                     "cheie":  "aninoasa"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Curtea de Arges",
+                                     "cheie":  "curtea-de-arges"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Experimental Mihaiesti",
+                                     "cheie":  "experimental-mihaiesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Costesti",
+                                     "cheie":  "costesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Cotmeana",
+                                     "cheie":  "cotmeana"
+                                 }
+                             ]
+              },
+    "Bacău":  {
+                  "directie":  "bacau",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul Silvic Privat Oituz",
+                                     "cheie":  "oituz"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Sascut",
+                                     "cheie":  "sascut"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Mionesti",
+                                     "cheie":  "mionesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Oituz",
+                                     "cheie":  "oituz"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Targu Ocna",
+                                     "cheie":  "targu-ocna"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Ghimes Faget R.A.",
+                                     "cheie":  "faget"
+                                 },
+                                 {
+                                     "label":  "SC Ocolul silvic Lignum SRL",
+                                     "cheie":  "lignum"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Traian",
+                                     "cheie":  "traian"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Zeletin",
+                                     "cheie":  "zeletin"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Caiuti",
+                                     "cheie":  "caiuti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Ciobanus",
+                                     "cheie":  "ciobanus"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Bacau",
+                                     "cheie":  "bacau"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Bisericesc Bacău\nOcolul silvic Blăgești",
+                                     "cheie":  "blagesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Comanesti",
+                                     "cheie":  "comanesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Livezi",
+                                     "cheie":  "livezi"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic M. Casin",
+                                     "cheie":  "m-casin"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Darmanesti",
+                                     "cheie":  "darmanesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Fantanele",
+                                     "cheie":  "fantanele"
+                                 }
+                             ]
+              },
+    "Bihor":  {
+                  "directie":  "bihor",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul silvic Sacuieni",
+                                     "cheie":  "sacuieni"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Sfanta Maria S.R.L.",
+                                     "cheie":  "sfanta-maria-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Padurea Craiului S.R.L.",
+                                     "cheie":  "padurea-craiului-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Remeti",
+                                     "cheie":  "remeti"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Tinca",
+                                     "cheie":  "tinca"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvicMarghita",
+                                     "cheie":  "marghita"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Soimi R.A.",
+                                     "cheie":  "soimi-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Sudrigiu",
+                                     "cheie":  "sudrigiu"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Codrii Beiusului RA",
+                                     "cheie":  "codrii-beiusului-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Codrii Camarii RA",
+                                     "cheie":  "codrii-camarii-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Alesd",
+                                     "cheie":  "alesd"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Beius",
+                                     "cheie":  "beius"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Lazareni",
+                                     "cheie":  "lazareni-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Oradea",
+                                     "cheie":  "oradea"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Crisul Negru Superior Lunca SRL",
+                                     "cheie":  "crisul-negru-superior-lunca-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Dobresti",
+                                     "cheie":  "dobresti"
+                                 }
+                             ]
+              },
+    "Bistrița-Năsăud":  {
+                            "directie":  "bistrita-nasaud",
+                            "ocoale":  [
+                                           {
+                                               "label":  "Ocolul Silvic Somes Tibles",
+                                               "cheie":  "somes-tibles"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Tihuta Colibita R.A.",
+                                               "cheie":  "tihuta-colibita-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Maieru R.A.",
+                                               "cheie":  "maieru-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Plaiurile Heniului",
+                                               "cheie":  "plaiurile-heniului-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul sivic Tiha Birgaului RA",
+                                               "cheie":  "ocolul-sivic-tiha-birgaului-ra"
+                                           },
+                                           {
+                                               "label":  "Regia Autonoma Ocolul Silvic Valea Sieului R.A.",
+                                               "cheie":  "regia-autonoma-ocolul-silvic-valea-sieului-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Valea Ilvei",
+                                               "cheie":  "valea-ilvei"
+                                           },
+                                           {
+                                               "label":  "Ocolul Sivic Izvorul Somesului Mare R.A.",
+                                               "cheie":  "ocolul-sivic-izvorul-somesului-mare-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Feldru",
+                                               "cheie":  "feldru"
+                                           },
+                                           {
+                                               "label":  "Ocolul silvic Bistrita Bargaului",
+                                               "cheie":  "bistrita"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Comunal Josenii Bargaului",
+                                               "cheie":  "comunal-josenii-bargaului"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic al Municipiului Bistrita R.A.",
+                                               "cheie":  "al-municipiului-bistrita-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Beclean",
+                                               "cheie":  "beclean"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Dealu Negru",
+                                               "cheie":  "dealu-negru"
+                                           },
+                                           {
+                                               "label":  "Ocolul silvic Experimental Lechinta",
+                                               "cheie":  "baza-experimentala-lechinta"
+                                           },
+                                           {
+                                               "label":  "Ocolul Silvic Comunal Telciu R.A.",
+                                               "cheie":  "comunal-telciu-r-a"
+                                           },
+                                           {
+                                               "label":  "Ocolul silvic Cormaia Anies R.A.",
+                                               "cheie":  "cormaia-anies-r-a"
+                                           }
+                                       ]
+                        },
+    "Botoșani":  {
+                     "directie":  "botosani",
+                     "ocoale":  [
+                                    {
+                                        "label":  "Ocolul silvic Flamanzi",
+                                        "cheie":  "flamanzi"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Mihai Eminescu",
+                                        "cheie":  "mihai-eminescu"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Trusesti",
+                                        "cheie":  "trusesti"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Botosani",
+                                        "cheie":  "botosani"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Darabani",
+                                        "cheie":  "darabani"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Dorohoi",
+                                        "cheie":  "dorohoi"
+                                    }
+                                ]
+                 },
+    "Brăila":  {
+                   "directie":  "braila",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Ocolul silvic Lacu Sarat",
+                                      "cheie":  "lacu-sarat"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Ianca",
+                                      "cheie":  "ianca"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Braila",
+                                      "cheie":  "braila"
+                                  }
+                              ]
+               },
+    "Brașov":  {
+                   "directie":  "brasov",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Regia Publica Locala a Padurilor Sacele R.A.",
+                                      "cheie":  "regia-publica-locala-a-padurilor-sacele-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala a Padurilor Stejarul R.A.",
+                                      "cheie":  "regia-publica-locala-a-padurilor-stejarul-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala a Padurilor Kronstadt R.A.",
+                                      "cheie":  "regia-publica-locala-a-padurilor-kronstadt-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala a Padurilor Piatra Craiului R.A.",
+                                      "cheie":  "regia-publica-locala-a-padurilor-piatra-craiului-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala Ocolul Silvic Padurile Fagarasului R.A.",
+                                      "cheie":  "fagaras"
+                                  },
+                                  {
+                                      "label":  "RPL Măieruş R.A.",
+                                      "cheie":  "regia-publica-locala-a-padurilor-maierus-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala Ocolul Silvic Bucegi Piatra Craiului R.A.",
+                                      "cheie":  "bucegi-piatra-craiului-ciucas-r-a"
+                                  },
+                                  {
+                                      "label":  "Regia Publica Locala Ocolul Silvic Padurea Bogatii R.A.",
+                                      "cheie":  "regia-publica-locala-padurea-bogatii-r-a"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Teliu",
+                                      "cheie":  "teliu"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic al Orasului Rasnov R.A.",
+                                      "cheie":  "al-orasului-rasnov-r-a"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Brasov",
+                                      "cheie":  "brasov"
+                                  },
+                                  {
+                                      "label":  "Asociaţia Ocolul Silvic Carpathia",
+                                      "cheie":  "asociatia-ocolul-silvic-carpathia"
+                                  },
+                                  {
+                                      "label":  "Baza Experimentala Sacele",
+                                      "cheie":  "baza-experimentala-sacele"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Fagaras",
+                                      "cheie":  "fagaras"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Padurile Sincii",
+                                      "cheie":  "regia-publica-locala-padurile-sincii-r-a"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Ciucas R.A.",
+                                      "cheie":  "ciucas-r-a"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Codrii Cetatilor R.A.",
+                                      "cheie":  "codrii-cetatilor-r-a"
+                                  }
+                              ]
+               },
+    "București":  {
+                      "directie":  "bucuresti",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Bucuresti",
+                                         "cheie":  "bucuresti"
+                                     }
+                                 ]
+                  },
+    "Buzău":  {
+                  "directie":  "buzau",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul Silvic Ramnicu Sarat",
+                                     "cheie":  "ramnicu-sarat"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Penteleu",
+                                     "cheie":  "penteleu"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Tisău",
+                                     "cheie":  "tisau"
+                                 },
+                                 {
+                                     "label":  "SC Ocolul Silvic Siriu SRL",
+                                     "cheie":  "siriu-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Vintila Voda",
+                                     "cheie":  "vintila-voda"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Cislau",
+                                     "cheie":  "cislau"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Buzau",
+                                     "cheie":  "buzau"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Gura Teghii",
+                                     "cheie":  "gura-teghii"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Parscov",
+                                     "cheie":  "parscov"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Nehoiu Privat",
+                                     "cheie":  "nehoiu-privat"
+                                 }
+                             ]
+              },
+    "Călărași":  {
+                     "directie":  "calarasi",
+                     "ocoale":  [
+                                    {
+                                        "label":  "Ocolul silvic Mitreni",
+                                        "cheie":  "mitreni"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Lehliu",
+                                        "cheie":  "lehliu"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Calarasi",
+                                        "cheie":  "calarasi"
+                                    }
+                                ]
+                 },
+    "Caraș-Severin":  {
+                          "directie":  "caras-severin",
+                          "ocoale":  [
+                                         {
+                                             "label":  "Ocolul Silvic Paltinis",
+                                             "cheie":  "paltinis"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Resita",
+                                             "cheie":  "resita"
+                                         },
+                                         {
+                                             "label":  "Ocolul Silvic Otelul Rosu",
+                                             "cheie":  "otelul-rosu"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Nera",
+                                             "cheie":  "nera"
+                                         },
+                                         {
+                                             "label":  "Ocolul Silvic Oravita",
+                                             "cheie":  "oravita"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Rusca Montana",
+                                             "cheie":  "rusca-montana"
+                                         },
+                                         {
+                                             "label":  "RPL OS Bănia R.A.",
+                                             "cheie":  "regia-publica-locala-bania-r-a"
+                                         },
+                                         {
+                                             "label":  "SC Ocolul Silvic Valea - Bistrei SRL",
+                                             "cheie":  "valea-bistrei-s-r-l"
+                                         },
+                                         {
+                                             "label":  "Ocolul Silvic Valiug",
+                                             "cheie":  "valiug"
+                                         },
+                                         {
+                                             "label":  "Ocolul Silvic Sasca Montana",
+                                             "cheie":  "sasca-montana"
+                                         },
+                                         {
+                                             "label":  "Ocolul Silvic Teregova",
+                                             "cheie":  "teregova"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Banatul Montan R.A.",
+                                             "cheie":  "banatul-montan-r-a"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Berzasca",
+                                             "cheie":  "berzasca"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Baile Hersulane",
+                                             "cheie":  "baile-hersulane"
+                                         },
+                                         {
+                                             "label":  "Ocolul de Regim Silvic Hercules SRL",
+                                             "cheie":  "ocolul-de-regim-silvic-hercules-s-r-l"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Anina",
+                                             "cheie":  "anina"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Bocsa Montana",
+                                             "cheie":  "bocsa-montana"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Mehadia",
+                                             "cheie":  "mehadia"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Moldova Noua",
+                                             "cheie":  "moldova-noua"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic experimental Caransebes",
+                                             "cheie":  "baza-experimentala-caransebes"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Bocsa Romana",
+                                             "cheie":  "bocsa-romana"
+                                         },
+                                         {
+                                             "label":  "Ocolul silvic Bozovici",
+                                             "cheie":  "bozovici"
+                                         }
+                                     ]
+                      },
+    "Cluj":  {
+                 "directie":  "cluj",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul silvic Șoimul Arieș R.A.",
+                                    "cheie":  "soimul-aries-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul silvic privat Vladeasa Huedin SRL",
+                                    "cheie":  "privat-vladeasa-huedin-s-r-l"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Somesul Rece",
+                                    "cheie":  "somesul-rece"
+                                },
+                                {
+                                    "label":  "Ocolul Silvicc Beliş",
+                                    "cheie":  "belis"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Turda",
+                                    "cheie":  "turda"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Dej",
+                                    "cheie":  "dej"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Cluj",
+                                    "cheie":  "cluj"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Gherla",
+                                    "cheie":  "gherla"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Huedin",
+                                    "cheie":  "huedin"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Gilău",
+                                    "cheie":  "gilau"
+                                }
+                            ]
+             },
+    "Constanța":  {
+                      "directie":  "constanta",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Harsova",
+                                         "cheie":  "harsova"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Murfatlar",
+                                         "cheie":  "murfatlar"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Baneasa",
+                                         "cheie":  "baneasa"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Dunărea de Jos",
+                                         "cheie":  "dunarea-de-jos"
+                                     }
+                                 ]
+                  },
+    "Covasna":  {
+                    "directie":  "covasna",
+                    "ocoale":  [
+                                   {
+                                       "label":  "Ocolul Silvic Privat Mereni",
+                                       "cheie":  "privat-mereni"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Bretcu",
+                                       "cheie":  "privat-bretcu"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Targu Secuiesc",
+                                       "cheie":  "privat-targu-secuiesc"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Talisoara",
+                                       "cheie":  "talisoara"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Zagon",
+                                       "cheie":  "privat-zagon"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Baraolt",
+                                       "cheie":  "privat-baraolt"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Buzaul Ardelean R.A.",
+                                       "cheie":  "buzaul-ardelean-r-a"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Bretcu",
+                                       "cheie":  "bretcu"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Comandau",
+                                       "cheie":  "comandau"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Hatod S.R.L.",
+                                       "cheie":  "hatod-s-r-l"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Covasna",
+                                       "cheie":  "covasna"
+                                   }
+                               ]
+                },
+    "Dâmbovița":  {
+                      "directie":  "dambovita",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Targoviste",
+                                         "cheie":  "targoviste"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Sturzeni",
+                                         "cheie":  "sturzeni"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Valea Mare",
+                                         "cheie":  "valea-mare-ar"
+                                     },
+                                     {
+                                         "label":  "S.C. Ocolul Silvic Ialomicioara S.R.L.",
+                                         "cheie":  "ialomicioara"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Vlasia SRL",
+                                         "cheie":  "vlasia"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Racari",
+                                         "cheie":  "racari"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Gaesti",
+                                         "cheie":  "gaesti"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Bucsani",
+                                         "cheie":  "bucsani"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Moreni",
+                                         "cheie":  "moreni"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Pucioasa",
+                                         "cheie":  "pucioasa"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Muntenia",
+                                         "cheie":  "muntenia"
+                                     }
+                                 ]
+                  },
+    "Dolj":  {
+                 "directie":  "dolj",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul silvic Poiana Mare",
+                                    "cheie":  "poiana-mare"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Perisor",
+                                    "cheie":  "perisor"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Renasterea Padurii",
+                                    "cheie":  "renasterea-padurii"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Segarcea",
+                                    "cheie":  "segarcea"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Sadova",
+                                    "cheie":  "sadova"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Calafat",
+                                    "cheie":  "calafat"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Amaradia",
+                                    "cheie":  "amaradia"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Craiova",
+                                    "cheie":  "craiova"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Filiasi",
+                                    "cheie":  "filiasi"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Dabuleni",
+                                    "cheie":  "dabuleni"
+                                }
+                            ]
+             },
+    "Galați":  {
+                   "directie":  "galati",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Ocolul silvic Tecuci",
+                                      "cheie":  "tecuci"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Hanu Conachi",
+                                      "cheie":  "hanu-conachi"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Galaţi",
+                                      "cheie":  "galati"
+                                  }
+                              ]
+               },
+    "Giurgiu":  {
+                    "directie":  "giurgiu",
+                    "ocoale":  [
+                                   {
+                                       "label":  "Ocolul silvic Ghimpati",
+                                       "cheie":  "ghimpati"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Giurgiu",
+                                       "cheie":  "giurgiu"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Bolintin",
+                                       "cheie":  "bolintin"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Comana",
+                                       "cheie":  "comana"
+                                   }
+                               ]
+                },
+    "Gorj":  {
+                 "directie":  "gorj",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul Silvic Pesteana",
+                                    "cheie":  "pesteana"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Polovragi",
+                                    "cheie":  "polovragi"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Pades",
+                                    "cheie":  "pades"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Parangul Mic",
+                                    "cheie":  "parangul-mic"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Tismana",
+                                    "cheie":  "tismana"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Turceni",
+                                    "cheie":  "turceni"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Runcu",
+                                    "cheie":  "runcu"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Tg. Jiu",
+                                    "cheie":  "tg-jiu"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Bratcuta R.A.",
+                                    "cheie":  "bratcuta-r-a"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Carbunesti",
+                                    "cheie":  "carbunesti"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic \"Jiul\"",
+                                    "cheie":  "jiul"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Brancusi",
+                                    "cheie":  "brancusi"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Motru",
+                                    "cheie":  "motru"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Novaci",
+                                    "cheie":  "novaci"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Eparhial Gorj",
+                                    "cheie":  "eparhial-gorj"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Hurezani",
+                                    "cheie":  "hurezani"
+                                }
+                            ]
+             },
+    "Harghita":  {
+                     "directie":  "harghita",
+                     "ocoale":  [
+                                    {
+                                        "label":  "Ocolul Silvic Particular Gheorgheni",
+                                        "cheie":  "particular-gheorgheni"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Miercurea Ciuc",
+                                        "cheie":  "miercurea-ciuc"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Homorod",
+                                        "cheie":  "homorod"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Particular Miercurea Ciuc S.R.L.",
+                                        "cheie":  "particular-miercurea-ciuc-s-r-l"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Tulghes",
+                                        "cheie":  "tulghes"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Toplita",
+                                        "cheie":  "toplita"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Sânmartin S.R.L.",
+                                        "cheie":  "sanmartin-s-r-l"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Borsec",
+                                        "cheie":  "borsec"
+                                    },
+                                    {
+                                        "label":  "Filiala Ocolul Silvic Privat Praid",
+                                        "cheie":  "filiala-ocolul-silvic-privat-praid"
+                                    },
+                                    {
+                                        "label":  "Filiala Ocolul Silvic Privat Odorheiu Secuiesc",
+                                        "cheie":  "filiala-ocolul-silvic-privat-odorheiu-secuiesc"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic de Regim Ciuc",
+                                        "cheie":  "de-regim-ciuc"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic Frumoasa S.R.L.",
+                                        "cheie":  "frumoasa-s-r-l"
+                                    },
+                                    {
+                                        "label":  "Ocolul silvic de Regim Zetea S.A.",
+                                        "cheie":  "de-regim-zetea-s-a"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic de Regim Gheorgheni S.A.",
+                                        "cheie":  "de-regim-gheorgheni-s-a"
+                                    }
+                                ]
+                 },
+    "Hunedoara":  {
+                      "directie":  "hunedoara",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul Silvic Simeria",
+                                         "cheie":  "simeria"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Retezatul Clopotiva - Rau de Mori S.R.L.",
+                                         "cheie":  "sc-retezatul-clopotiva-rau-de-mori-srl"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Retezat",
+                                         "cheie":  "retezat"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Valea Hategului R.A.",
+                                         "cheie":  "regia-publica-locala-valea-hategului-ra"
+                                     },
+                                     {
+                                         "label":  "Regia Publica Locala Ocolul Silvic Valea Orastiei R.A.",
+                                         "cheie":  "regia-publica-locala-valea-orastiei-ra"
+                                     },
+                                     {
+                                         "label":  "Regia Publica Locala Ocolul Silvic Tinutul Padurenilor R.A.",
+                                         "cheie":  "regia-publica-locala-tinutul-padurenilor-ra"
+                                     },
+                                     {
+                                         "label":  "Ocolului Silvic de Regim Floare de Colț SRL",
+                                         "cheie":  "de-regim-floare-de-colt-s-r-l"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Pui",
+                                         "cheie":  "pui"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Gradiste",
+                                         "cheie":  "gradiste"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Geoagiu",
+                                         "cheie":  "geoagiu"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Dobra",
+                                         "cheie":  "dobra"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Hunedoara",
+                                         "cheie":  "hunedoara"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Petrosani",
+                                         "cheie":  "petrosani"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Lupeni",
+                                         "cheie":  "lupeni"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Ilia",
+                                         "cheie":  "ilia"
+                                     }
+                                 ]
+                  },
+    "Ialomița":  {
+                     "directie":  "ialomita",
+                     "ocoale":  [
+                                    {
+                                        "label":  "Ocolul Siulvic Fetesti",
+                                        "cheie":  "fetesti"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Urziceni",
+                                        "cheie":  "urziceni"
+                                    },
+                                    {
+                                        "label":  "Ocolul Silvic Slobozia",
+                                        "cheie":  "slobozia"
+                                    }
+                                ]
+                 },
+    "Iași":  {
+                 "directie":  "iasi",
+                 "ocoale":  [
+                                {
+                                    "label":  "Ocolul Silvic Pascani",
+                                    "cheie":  "pascani"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Padureni",
+                                    "cheie":  "padureni"
+                                },
+                                {
+                                    "label":  "Ocoulu Silvic Raducaneni",
+                                    "cheie":  "raducaneni"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Podu Iloaiei",
+                                    "cheie":  "podu-iloaiei"
+                                },
+                                {
+                                    "label":  "Ocolul silvic Lunca Cetatuii",
+                                    "cheie":  "lunca-cetatuii"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Dobrovat",
+                                    "cheie":  "dobrovat"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Bisericesc Iasi\nOcolul silvic Cetățuia",
+                                    "cheie":  "cetatuia"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Iasi",
+                                    "cheie":  "iasi"
+                                },
+                                {
+                                    "label":  "Ocolul Silvic Harlau",
+                                    "cheie":  "harlau"
+                                }
+                            ]
+             },
+    "Ilfov":  {
+                  "directie":  "ilfov",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul silvic Scrovistea",
+                                     "cheie":  "scrovistea"
+                                 },
+                                 {
+                                     "label":  "Statiunea de Experimentare Productie Stefanesti",
+                                     "cheie":  "statiunea-de-experimentare-productie-stefanesti"
+                                 },
+                                 {
+                                     "label":  "Ocolul silivc Snagov",
+                                     "cheie":  "snagov"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Branesti",
+                                     "cheie":  "branesti"
+                                 }
+                             ]
+              },
+    "Maramureș":  {
+                      "directie":  "maramures",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Somcuta Mare",
+                                         "cheie":  "somcuta-mare"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Strambu Baiut",
+                                         "cheie":  "strambu-baiut"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Poieni",
+                                         "cheie":  "poieni"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Sighetu Marmatiei",
+                                         "cheie":  "sighet"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Ulmeni",
+                                         "cheie":  "ulmeni"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Viseu",
+                                         "cheie":  "viseu"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Targu Lapus",
+                                         "cheie":  "targu-lapus"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Tautii Magheraus",
+                                         "cheie":  "tautii-magheraus"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Municipal Baia Mare R.A.",
+                                         "cheie":  "municipal-baia-mare-r-a"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Baia Sprie",
+                                         "cheie":  "baia-sprie"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Borșa",
+                                         "cheie":  "borsa"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Alpina Borsa R.A.",
+                                         "cheie":  "alpina-borsa-r-a"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Baia Mare\n\nOcolul silvic Firiza",
+                                         "cheie":  "firiza"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Grosii Tiblesului",
+                                         "cheie":  "grosii-tiblesului"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Mara",
+                                         "cheie":  "mara"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Composesoral SRL",
+                                         "cheie":  "composesoral-s-r-l"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Dragomiresti",
+                                         "cheie":  "dragomiresti"
+                                     }
+                                 ]
+                  },
+    "Mehedinți":  {
+                      "directie":  "mehedinti",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul Silvic Strehaia",
+                                         "cheie":  "strehaia"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Simian",
+                                         "cheie":  "simian"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Vanju Mare",
+                                         "cheie":  "vanju-mare"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Tarnita",
+                                         "cheie":  "tarnita"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Corcova",
+                                         "cheie":  "corcova"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Baia de Arama",
+                                         "cheie":  "baia-de-arama"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Orsova",
+                                         "cheie":  "orsova"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Drobeta Turnu Severin",
+                                         "cheie":  "drobeta-turnu-severin"
+                                     }
+                                 ]
+                  },
+    "Mureș":  {
+                  "directie":  "mures",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul silvic Sighisoara",
+                                     "cheie":  "sighisoara"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Reghin",
+                                     "cheie":  "reghin"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Rastolita",
+                                     "cheie":  "rastolita"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Vatava",
+                                     "cheie":  "vatava"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Targu Mures",
+                                     "cheie":  "targu-mures"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Sovata",
+                                     "cheie":  "sovata"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Lunca Bradului",
+                                     "cheie":  "lunca-bradului"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvi Tarnaveni",
+                                     "cheie":  "tarnaveni"
+                                 },
+                                 {
+                                     "label":  "Filiala Ocolul Silvic Muresul",
+                                     "cheie":  "filiala-ocolul-silvic-muresul"
+                                 },
+                                 {
+                                     "label":  "Filiala Ocolul Silvic Ghindari",
+                                     "cheie":  "filiala-ocolul-silvic-ghindari"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Ludus",
+                                     "cheie":  "ludus"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Gurghiu",
+                                     "cheie":  "gurghiu"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Fancel",
+                                     "cheie":  "fancel"
+                                 }
+                             ]
+              },
+    "Neamț":  {
+                  "directie":  "neamt",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul silvic Roznov",
+                                     "cheie":  "roznov"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Tarcau",
+                                     "cheie":  "tarcau"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Prokonhit S.R.L.                         Ocolul Silvic Prokon Hit Timber",
+                                     "cheie":  "prokonhit-s-r-l-ocolul-silvic-prokon-hit-timber"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Roman",
+                                     "cheie":  "roman"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Vaduri",
+                                     "cheie":  "vaduri"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Varatec",
+                                     "cheie":  "varatec"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Targu Neamt",
+                                     "cheie":  "targu-neamt"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Tazlau",
+                                     "cheie":  "tazlau"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Borca",
+                                     "cheie":  "borca"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Brates",
+                                     "cheie":  "brates"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Bicaz",
+                                     "cheie":  "bicaz"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Bisericesc Neamt\nOcolul silvic Vânători",
+                                     "cheie":  "vanatori"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Pipirig",
+                                     "cheie":  "pipirig"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Poiana Teiului",
+                                     "cheie":  "poiana-teiului"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Garcina",
+                                     "cheie":  "garcina"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Hangu",
+                                     "cheie":  "hangu-s-r-l"
+                                 }
+                             ]
+              },
+    "NECLASIFICAT":  {
+                         "directie":  "neclasificat",
+                         "ocoale":  [
+                                        {
+                                            "label":  "Ocolul silvic Pitesti",
+                                            "cheie":  "pitesti"
+                                        },
+                                        {
+                                            "label":  "Ocolul Silvic Comunal Romuli R.A.",
+                                            "cheie":  "comunal-romuli-r-a"
+                                        },
+                                        {
+                                            "label":  "Ocolul Silvic Bistrita",
+                                            "cheie":  "bistrita"
+                                        }
+                                    ]
+                     },
+    "Olt":  {
+                "directie":  "olt",
+                "ocoale":  [
+                               {
+                                   "label":  "Ocolul silvic Romanați",
+                                   "cheie":  "romanati"
+                               },
+                               {
+                                   "label":  "Ocolul silvic Slatina",
+                                   "cheie":  "slatina"
+                               },
+                               {
+                                   "label":  "Ocolul silvic Vulturesti",
+                                   "cheie":  "vulturesti"
+                               },
+                               {
+                                   "label":  "Ocolul silvic Draganesti Olt",
+                                   "cheie":  "draganesti-olt"
+                               },
+                               {
+                                   "label":  "Ocolu silvic Bals",
+                                   "cheie":  "bals"
+                               },
+                               {
+                                   "label":  "Ocolul silvic Caracal",
+                                   "cheie":  "caracal"
+                               },
+                               {
+                                   "label":  "Ocolul silvic Corabia",
+                                   "cheie":  "corabia"
+                               }
+                           ]
+            },
+    "Prahova":  {
+                    "directie":  "prahova",
+                    "ocoale":  [
+                                   {
+                                       "label":  "Ocolul silvic Sinaia",
+                                       "cheie":  "sinaia"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Ploiesti",
+                                       "cheie":  "ploiesti"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Slanic",
+                                       "cheie":  "slanic"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Verbila",
+                                       "cheie":  "verbila"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Valenii de Munte",
+                                       "cheie":  "valenii-de-munte"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Maneciu",
+                                       "cheie":  "maneciu"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Azuga",
+                                       "cheie":  "azuga"
+                                   },
+                                   {
+                                       "label":  "Asociatia Juridica Ocolul Silvic Ever Green",
+                                       "cheie":  "juridica-ocolul-silvic-ever-green"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Campina",
+                                       "cheie":  "campina"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Ingleby",
+                                       "cheie":  "ingleby"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Doftana",
+                                       "cheie":  "doftana"
+                                   }
+                               ]
+                },
+    "Sălaj":  {
+                  "directie":  "salaj",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul silvic Magura Simleu Silvaniei",
+                                     "cheie":  "magura-simleu-silvaniei"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Jibou",
+                                     "cheie":  "jibou"
+                                 },
+                                 {
+                                     "label":  "Ocolului Silvic Paltinul 2018",
+                                     "cheie":  "paltinul-2018"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Stejarul Zalau",
+                                     "cheie":  "stejarul-zalau"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Blidaru",
+                                     "cheie":  "blidaru"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Almas",
+                                     "cheie":  "almas"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Ileanda",
+                                     "cheie":  "ileanda"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Cehu Silvaniei",
+                                     "cheie":  "cehu-silvaniei"
+                                 }
+                             ]
+              },
+    "Satu Mare":  {
+                      "directie":  "satu-mare",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Livada",
+                                         "cheie":  "livada"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Codrii Sătmarului",
+                                         "cheie":  "codrii-satmarului"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Satu Mare",
+                                         "cheie":  "satu-mare"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Negresti Oas",
+                                         "cheie":  "negresti-oas"
+                                     },
+                                     {
+                                         "label":  "Ocolul Silvic Asociatia Salcamul ciumesti",
+                                         "cheie":  "asociatia-salcamul-ciumesti"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Ardud R.A.",
+                                         "cheie":  "ardud-r-a"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Carei\n\nOcolul silvic Tășnad",
+                                         "cheie":  "tasnad"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Borlesti",
+                                         "cheie":  "borlesti"
+                                     }
+                                 ]
+                  },
+    "Sibiu":  {
+                  "directie":  "sibiu",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Cindrel R.A.",
+                                     "cheie":  "regia-publica-locala-cindrel-r-a"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Dealul Sibiului R.A.",
+                                     "cheie":  "dealul-sibiului-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Valea Cibinului-Saliste",
+                                     "cheie":  "valea-cibinului-saliste"
+                                 },
+                                 {
+                                     "label":  "Ocolului Silvic Pădurea Albastră S.R.L.",
+                                     "cheie":  "padurea-albastra-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Regia Publică Locală Ocolul Silvic Gura Râului",
+                                     "cheie":  "regia-publica-locala-gura-raului-r-a"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Valea Sadului R.A.",
+                                     "cheie":  "regia-publica-locala-valea-sadului-r-a"
+                                 },
+                                 {
+                                     "label":  "Rgia Publica Locala Ocolul Silvic Talmaciu R.A.",
+                                     "cheie":  "rgia-publica-locala-ocolul-silvic-talmaciu-r-a"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Izvorul Florii R.A.",
+                                     "cheie":  "izvorul-florii-r-a"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Valea Frumoasei R.A.",
+                                     "cheie":  "regia-publica-locala-valea-frumoasei-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Avrig",
+                                     "cheie":  "avrig"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Dumbraveni",
+                                     "cheie":  "dumbraveni"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Agnita",
+                                     "cheie":  "agnita"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Arpas",
+                                     "cheie":  "arpas"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Jina  Ocolul Silvic Jina S.R.L.",
+                                     "cheie":  "jina-ocolul-silvic-jina-s-r-l"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Rasinari R.A.",
+                                     "cheie":  "rasinari-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Sibiu",
+                                     "cheie":  "sibiu"
+                                 },
+                                 {
+                                     "label":  "Ocolul silvic Medias",
+                                     "cheie":  "medias"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Miercurea Sibiului",
+                                     "cheie":  "miercurea-sibiului"
+                                 }
+                             ]
+              },
+    "Suceava":  {
+                    "directie":  "suceava",
+                    "ocoale":  [
+                                   {
+                                       "label":  "Ocolul Silvic Patrauti",
+                                       "cheie":  "patrauti"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Pojorata",
+                                       "cheie":  "pojorata"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Falticeni",
+                                       "cheie":  "privat-falticeni"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Moldovita",
+                                       "cheie":  "moldovita"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Iacobeni",
+                                       "cheie":  "iacobeni"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Malini",
+                                       "cheie":  "malini"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Marginea",
+                                       "cheie":  "marginea"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Putna",
+                                       "cheie":  "putna"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Tomnatic",
+                                       "cheie":  "baza-experimentala-tomnatic"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Vama",
+                                       "cheie":  "vama"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Vatra Dornei",
+                                       "cheie":  "vatra-dornei"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Stulpicani",
+                                       "cheie":  "stulpicani"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Rasca",
+                                       "cheie":  "rasca"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Silva Bucovina S.R.L.",
+                                       "cheie":  "silva-bucovina"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Solca",
+                                       "cheie":  "solca"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Brodina",
+                                       "cheie":  "brodina"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Brosteni",
+                                       "cheie":  "brosteni"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Bucovina",
+                                       "cheie":  "bucovina"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Breaza",
+                                       "cheie":  "breaza"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Adancata",
+                                       "cheie":  "adancata"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Bașotă",
+                                       "cheie":  "basota"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Bisericesc Ilisesti S.R.L.",
+                                       "cheie":  "bisericesc-ilisesti"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Cirlibaba",
+                                       "cheie":  "cirlibaba"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Falcau",
+                                       "cheie":  "falcau"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Frasin",
+                                       "cheie":  "frasin"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Gura Humorului",
+                                       "cheie":  "gura-humorului"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Dorna Candrenilor",
+                                       "cheie":  "dorna-candrenilor"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Crucea",
+                                       "cheie":  "crucea"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Dolhasca",
+                                       "cheie":  "dolhasca"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Dorna",
+                                       "cheie":  "dorna"
+                                   }
+                               ]
+                },
+    "Teleorman":  {
+                      "directie":  "teleorman",
+                      "ocoale":  [
+                                     {
+                                         "label":  "Ocolul silvic Slavesti",
+                                         "cheie":  "slavesti"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Turnu Magurele",
+                                         "cheie":  "turnu-magurele"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Alexandria",
+                                         "cheie":  "alexandria"
+                                     },
+                                     {
+                                         "label":  "Ocolul silvic Rosiori de Vede",
+                                         "cheie":  "rosiori-de-vede"
+                                     }
+                                 ]
+                  },
+    "Timiș":  {
+                  "directie":  "timis",
+                  "ocoale":  [
+                                 {
+                                     "label":  "Ocolul Silvic Lunca Timisului",
+                                     "cheie":  "lunca-timisului"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Timisoara",
+                                     "cheie":  "timisoara"
+                                 },
+                                 {
+                                     "label":  "Regia Publica Locala Ocolul Silvic Stejarul R.A.",
+                                     "cheie":  "regia-publica-locala-stejarul-r-a"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Lugoj",
+                                     "cheie":  "lugoj"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Ana Lugojana",
+                                     "cheie":  "ana-lugojana"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Cosava",
+                                     "cheie":  "cosava"
+                                 },
+                                 {
+                                     "label":  "Ocolul Silvic Faget",
+                                     "cheie":  "faget"
+                                 }
+                             ]
+              },
+    "Tulcea":  {
+                   "directie":  "tulcea",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Ocolul silvic Rusca",
+                                      "cheie":  "ocolul-silvc-rusca"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Niculitel",
+                                      "cheie":  "ocolulsilvic-niculitel"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Tulcea",
+                                      "cheie":  "tulcea"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Stejaru",
+                                      "cheie":  "stejaru"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Cerna",
+                                      "cheie":  "cerna"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Babadag",
+                                      "cheie":  "babadag"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Macin",
+                                      "cheie":  "macin"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Ciucurova",
+                                      "cheie":  "ciucurova"
+                                  }
+                              ]
+               },
+    "Vâlcea":  {
+                   "directie":  "valcea",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Ocolul silvic Saliste",
+                                      "cheie":  "saliste"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Romani",
+                                      "cheie":  "romani"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Rm. Valcea",
+                                      "cheie":  "rm-valcea"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Stoiceni",
+                                      "cheie":  "stoiceni"
+                                  },
+                                  {
+                                      "label":  "Ocolul SilvicBabeni",
+                                      "cheie":  "babeni"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Voineasa",
+                                      "cheie":  "voineasa"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Valea Lotrului",
+                                      "cheie":  "valea-lotrului"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Privat Buila",
+                                      "cheie":  "privat-buila"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Călimăneşti",
+                                      "cheie":  "calimanesti"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Caineni",
+                                      "cheie":  "caineni"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Bălceşti",
+                                      "cheie":  "balcesti"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Cozia Negoiu",
+                                      "cheie":  "cozia-negoiu"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Obarsia Lotrului Voineasa",
+                                      "cheie":  "obarsia-lotrului-voineasa"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Horezu",
+                                      "cheie":  "horezu"
+                                  },
+                                  {
+                                      "label":  "Ocolul Silvic Dragasani",
+                                      "cheie":  "dragasani"
+                                  }
+                              ]
+               },
+    "Vaslui":  {
+                   "directie":  "vaslui",
+                   "ocoale":  [
+                                  {
+                                      "label":  "Ocolul silvic Grivita",
+                                      "cheie":  "grivita"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Husi",
+                                      "cheie":  "husi"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Vaslui",
+                                      "cheie":  "vaslui"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Epureni",
+                                      "cheie":  "epureni"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Bacesti",
+                                      "cheie":  "bacesti"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Birlad",
+                                      "cheie":  "birlad"
+                                  },
+                                  {
+                                      "label":  "Ocolul silvic Brodoc",
+                                      "cheie":  "brodoc"
+                                  }
+                              ]
+               },
+    "Vrancea":  {
+                    "directie":  "vrancea",
+                    "ocoale":  [
+                                   {
+                                       "label":  "Ocolul Silvic Panciu - Valea Caregnei",
+                                       "cheie":  "panciu-valea-caregnei"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Obştea Tulnici",
+                                       "cheie":  "obstea-tulnici"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Naruja",
+                                       "cheie":  "naruja"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Privat Chiojdeni",
+                                       "cheie":  "privat-chiojdeni"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Zabala Nereju",
+                                       "cheie":  "zabala-nereju"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Vrana",
+                                       "cheie":  "vrana"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Soveja",
+                                       "cheie":  "soveja"
+                                   },
+                                   {
+                                       "label":  "O.S.GUGEŞTI\nO.S. Unirea",
+                                       "cheie":  "unirea"
+                                   },
+                                   {
+                                       "label":  "O.S. IRI. S.R.L\nO.S. INGKA Investments S.R.L.",
+                                       "cheie":  "ingka-investments-s-r-l"
+                                   },
+                                   {
+                                       "label":  "Filiala Ocolul Silvic Tulnici",
+                                       "cheie":  "filiala-ocolul-silvic-tulnici"
+                                   },
+                                   {
+                                       "label":  "Ocolul Silvic Clabucet",
+                                       "cheie":  "clabucet"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Focsani",
+                                       "cheie":  "focsani"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Experimental vidra",
+                                       "cheie":  "vidraru"
+                                   },
+                                   {
+                                       "label":  "Ocolul silvic Dumitresti",
+                                       "cheie":  "dumitresti"
+                                   }
+                               ]
+                }
+}

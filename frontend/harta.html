@@ -1,0 +1,297 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Harta dinamică · Tăieri planificate în 2026 · Green Eye</title>
+    <meta name="theme-color" content="#DAD2BC" />
+    <link rel="icon" type="image/svg+xml" href="../assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="vendor/leaflet.css" />
+    <link rel="stylesheet" href="harta.css" />
+    <script defer src="../js/green-eye.js"></script>
+    <script defer src="vendor/leaflet.js"></script>
+    <script defer src="data/judete.js"></script>
+    <script defer src="../js/config.js"></script>
+    <script defer src="api.js"></script>
+    <script defer src="js/harta/01-utils.js"></script>
+    <script defer src="js/harta/02-map-setup.js"></script>
+    <script defer src="js/harta/03-panel.js"></script>
+    <script defer src="js/harta/04-points.js"></script>
+    <script defer src="js/harta/05-layers.js"></script>
+    <script defer src="js/harta/06-bootstrap.js"></script>
+    <script defer src="js/harta/07-relief-3d.js"></script>
+    <script defer src="js/harta/08-start.js"></script>
+  </head>
+  <body>
+    <svg width="0" height="0" class="icons" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Separate land brightness, warm roads and blue waterways before
+             mapping the tiles to forest greens. Lift dark lettering to cream. -->
+        <filter id="forest-map" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+          <feColorMatrix values="
+             .48  .52  0  0  0
+              1   -1   0  0  0
+            -.6  -.4   1  0  0
+              0    0   0  1  0" />
+          <feComponentTransfer>
+            <feFuncR type="table" tableValues="1 1 1 .99 .98 .96 .94 .91 .86 .78 .68 .54 .40 .27 .19 .26 .31 .36 .41 .48 .77" />
+          </feComponentTransfer>
+          <feColorMatrix values="
+             1.1  1.35  0     0  -.15
+             .98   .55  .78   0   .09
+             .72   .10  1.55  0   .08
+              0     0    0    1    0" />
+        </filter>
+      </defs>
+      <symbol id="tree" viewBox="0 0 24 24"><path d="M12 2 6 10h3l-5 8h16l-5-8h3zM12 18v4" /></symbol>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M20 12H4m7-7-7 7 7 7" /></symbol>
+      <symbol id="search" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="7" />
+        <path d="m16 16 5 5" />
+      </symbol>
+      <symbol id="layers" viewBox="0 0 24 24">
+        <path d="m12 3 10 5-10 5L2 8zM2 12l10 5 10-5M2 16l10 5 10-5" />
+      </symbol>
+      <symbol id="filter" viewBox="0 0 24 24">
+        <path d="M3 7h3m5 0h10M3 17h10m5 0h3" />
+        <circle cx="8.5" cy="7" r="2.5" />
+        <circle cx="15.5" cy="17" r="2.5" />
+      </symbol>
+      <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6" /></symbol>
+      <symbol id="cross" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6" /></symbol>
+      <symbol id="pin" viewBox="0 0 24 24">
+        <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z" />
+        <circle cx="12" cy="10" r="2.7" />
+      </symbol>
+      <symbol id="cube" viewBox="0 0 24 24">
+        <path d="m12 2 9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10M7.5 4.5l9 5" />
+      </symbol>
+      <symbol id="shield" viewBox="0 0 24 24">
+        <path d="M12 2c2 2 6 3.5 8 4v6q0 6-8 10-8-4-8-10V6c2-.5 6-2 8-4Z" />
+        <path d="m8 12 3 3 5-6" />
+      </symbol>
+      <symbol id="list" viewBox="0 0 24 24">
+        <path d="M8 6h13M8 12h13M8 18h13M3 6h.5M3 12h.5M3 18h.5" />
+      </symbol>
+      <symbol id="orbit" viewBox="0 0 24 24">
+        <ellipse cx="12" cy="12" rx="9" ry="4.2" />
+        <path d="M12 3v18M8 5l4-2 4 2" />
+      </symbol>
+      <symbol id="reset3d" viewBox="0 0 24 24">
+        <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+        <path d="M3 3v5h5" />
+      </symbol>
+      <symbol id="expand" viewBox="0 0 24 24">
+        <path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7" />
+      </symbol>
+    </svg>
+    <header id="topMenu">
+      <a
+        class="home icon-btn"
+        href="../index.html"
+        aria-label="Green Eye – Acasă"
+        title="Acasă"
+        ><svg><use href="#arrow" /></svg
+      ></a>
+      <div class="brand">
+        <span class="nav-eye" data-green-eye data-state="open" data-gaze="0" aria-hidden="true">
+          <svg data-eye-sprite viewBox="1085.2 155 517.6 430" focusable="false">
+            <image href="../assets/green-eye-positions.png" width="2688" height="1512" preserveAspectRatio="none" />
+          </svg>
+        </span>
+        <h1>Harta dinamică</h1>
+        <span class="year">2026</span>
+      </div>
+      <nav aria-label="Instrumente hartă">
+        <div id="searchBox">
+          <button
+            id="find"
+            class="icon-btn"
+            aria-expanded="false"
+            aria-label="Caută un județ"
+            title="Caută un județ"
+          >
+            <svg><use href="#search" /></svg>
+          </button>
+          <input
+            hidden
+            id="query"
+            type="search"
+            placeholder="Caută un județ…"
+            aria-label="Numele județului"
+            autocomplete="off"
+            aria-controls="matches"
+          />
+          <div class="popup" id="matches" hidden></div>
+        </div>
+        <button id="filterBtn" aria-expanded="false" aria-controls="filters">
+          <svg><use href="#filter" /></svg>Filtre<span id="filterCount" hidden></span>
+        </button>
+        <button id="layersBtn" aria-expanded="false" aria-controls="layersPanel">
+          <svg><use href="#layers" /></svg>Straturi<svg class="caret"><use href="#down" /></svg>
+        </button>
+        <button
+          id="expandBtn"
+          class="icon-btn embed-only"
+          aria-label="Deschide harta pe tot ecranul"
+          title="Deschide harta pe tot ecranul"
+          hidden
+        >
+          <svg><use href="#expand" /></svg>
+        </button>
+      </nav>
+      <nav class="page-nav" aria-label="Navigare principală">
+        <a href="../index.html" aria-label="Acasă">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10Z"/></svg><span>Acasă</span>
+        </a>
+        <a href="../statistici.html" aria-label="Statistici">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V10m6 9V5m6 14v-7m6 7H2"/></svg><span>Statistici</span>
+        </a>
+        <a href="../predictii.html" aria-label="Predicții">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Zm7 13 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg><span>Predicții</span>
+        </a>
+      </nav>
+    </header>
+    <button
+      id="menuToggle"
+      class="edge"
+      aria-expanded="true"
+      aria-controls="topMenu"
+      aria-label="Ascunde meniul"
+    >
+      <svg><use href="#down" /></svg>
+    </button>
+    <main>
+      <div id="mapStage">
+        <div id="map" aria-label="Harta interactivă 3D a tăierilor planificate în România"></div>
+      </div>
+      <canvas id="scene3d" aria-hidden="true"></canvas>
+      <div id="tooltip3d" class="tooltip3d" hidden></div>
+      <div id="clusterMenu3d" class="popup cluster-menu-3d" hidden role="dialog" aria-label="Selectează APV"></div>
+      <div id="controls3d" class="card" aria-label="Controale vizualizare 3D">
+        <button
+          id="toggle3d"
+          type="button"
+          class="mode3d-btn active"
+          aria-pressed="true"
+          title="Comută între vizualizare 3D și 2D"
+        >
+          <svg><use href="#cube" /></svg><span>3D</span>
+        </button>
+        <span class="sep3d" aria-hidden="true"></span>
+        <button id="tiltDown" type="button" class="ctrl3d-btn" aria-label="Înclină mai puțin" title="Înclină mai puțin">−</button>
+        <button id="tiltUp" type="button" class="ctrl3d-btn" aria-label="Înclină mai mult 3D" title="Înclină mai mult 3D">+</button>
+        <button id="rotLeft" type="button" class="ctrl3d-btn" aria-label="Rotește stânga" title="Rotește stânga">↺</button>
+        <button id="rotRight" type="button" class="ctrl3d-btn" aria-label="Rotește dreapta" title="Rotește dreapta">↻</button>
+        <button id="reset3dBtn" type="button" class="ctrl3d-btn" aria-label="Resetează unghiul 3D" title="Resetează unghiul 3D">
+          <svg><use href="#reset3d" /></svg>
+        </button>
+      </div>
+      <div id="hint3d" class="hint3d" aria-hidden="true">Trage harta pentru rotire 3D</div>
+      <div id="drawer">
+        <aside id="panel" class="card" aria-label="Statistici și tăieri">
+          <div class="panel-top">
+            <span class="flag"></span>
+            <h2 id="heading">Situația națională</h2>
+          </div>
+          <div id="content"></div>
+        </aside>
+        <button
+          id="fold"
+          class="edge"
+          aria-expanded="true"
+          aria-controls="panel"
+          aria-label="Ascunde panoul"
+        >
+          <svg><use href="#down" /></svg>
+        </button>
+      </div>
+      <section class="popup popover" id="filters" hidden aria-label="Filtre">
+        <div class="row">
+          <h2>Filtre</h2>
+          <button class="close icon-btn" aria-label="Închide">
+            <svg><use href="#cross" /></svg>
+          </button>
+        </div>
+        <form id="form">
+          <label>Felul tăierii<select name="cut"></select></label>
+          <label>Tip de zonă protejată<select name="zone"></select></label>
+          <label>Specia principală<select name="species"></select></label>
+          <label>Natura produsului<select name="product"></select></label>
+          <div class="row">
+            <button id="clear" type="button">Resetează</button
+            ><button type="submit" class="primary">Aplică filtrele</button>
+          </div>
+        </form>
+      </section>
+      <section class="popup popover" id="layersPanel" hidden aria-label="Straturile hărții">
+        <div class="row">
+          <h2>Straturi</h2>
+          <button class="close icon-btn" aria-label="Închide">
+            <svg><use href="#cross" /></svg>
+          </button>
+        </div>
+        <label
+          >Tăieri planificate<input type="checkbox" id="pointsToggle" role="switch" checked
+        /></label>
+        <div class="row group">
+          <span class="hatch"></span>Zone protejate<button id="toggleAll">Toate</button>
+        </div>
+        <div id="zoneOptions"></div>
+      </section>
+      <div id="legendDrawer">
+        <section class="card" id="legend" aria-label="Legendă">
+          <h3>Legendă</h3>
+          <div id="legendItems">
+            <span><i class="dot"></i>Tăiere planificată</span>
+            <span><i class="dot overlap"></i>Tăiere în zonă protejată</span>
+            <span><i class="hatch"></i>Zonă protejată</span>
+          </div>
+        </section>
+        <button
+          id="legendBtn"
+          class="edge"
+          aria-expanded="true"
+          aria-controls="legend"
+          aria-label="Ascunde legenda"
+        >
+          <svg><use href="#down" /></svg>
+        </button>
+      </div>
+      <button id="back" class="card icon-btn" hidden aria-label="Înapoi">
+        <svg><use href="#arrow" /></svg>
+      </button>
+      <div id="notice" role="status" hidden></div>
+      <details id="sources">
+        <summary>Surse și metodă</summary>
+        <p>
+          <a
+            href="https://zebrahack.iqnox.tech/challenges/taieri-zone-protejate/"
+            target="_blank"
+            rel="noopener"
+            >ZebraHack · 2026</a
+          >
+          — acte de punere în valoare (APV). Un APV descrie o tăiere planificată. Punctul APV-ului
+          stabilește județul. Cifrele locale includ doar APV-urile localizate.
+        </p>
+        <p>
+          La scară mică, un punct poate grupa mai multe APV-uri. Roșu înseamnă că cel puțin unul atinge o
+          zonă protejată. Selectează un județ pentru a vedea lista și contururile individuale.
+        </p>
+        <p>
+          Volumul în zone protejate este estimat proporțional cu suprafața suprapusă. Zonele se pot
+          intersecta. Regulile afișate sunt orientative și nu au valoare juridică.
+        </p>
+        <p>
+          Hartă realizată cu <a href="https://leafletjs.com/">Leaflet</a>,
+          <a href="https://github.com/codeforgermany/click_that_hood">Click That ’Hood</a>,
+          <a href="https://www.naturalearthdata.com/">Natural Earth</a> și
+          <a href="https://github.com/tilezen/joerd/blob/master/docs/attribution.md"
+            >Terrain Tiles · Mapzen</a
+          >.
+        </p>
+      </details>
+    </main>
+  </body>
+</html>

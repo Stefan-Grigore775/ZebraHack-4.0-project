@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Predicții pe județe · Green Eye</title>
+    <meta
+      name="description"
+      content="Hartă interactivă a României pe județe cu vizualizare 3D cu copăcei și mașini de transport lemne."
+    />
+
+    <meta name="theme-color" content="#DAD2BC" />
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="./css/theme.css" />
+
+    <!-- App Styles & Scripts (100% Vanilla HTML/CSS/JS) -->
+    <link rel="stylesheet" href="./styles/main.css" />
+    <script src="./js/green-eye.js" defer></script>
+    <script src="./js/config.js" defer></script>
+    <script src="./scripts/predictii.js" defer></script>
+  </head>
+  <body class="predictii-body">
+    <!-- Top Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="header-left">
+          <a href="./index.html" class="brand" aria-label="Green Eye – Acasă">
+            <span class="nav-eye" data-green-eye data-state="open" data-gaze="0" aria-hidden="true">
+              <svg data-eye-sprite viewBox="1085.2 155 517.6 430" focusable="false">
+                <image href="./assets/green-eye-positions.png" width="2688" height="1512" preserveAspectRatio="none" />
+              </svg>
+            </span>
+            <span class="brand-text">
+              <strong class="green-eye-wordmark">Green Eye</strong>
+              <small>Pădurile, sub ochii noștri.</small>
+            </span>
+          </a>
+        </div>
+
+        <nav class="page-nav" aria-label="Navigare principală">
+          <a href="./index.html" aria-label="Acasă">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10Z"/></svg><span>Acasă</span>
+          </a>
+          <a href="./statistici.html" aria-label="Statistici">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V10m6 9V5m6 14v-7m6 7H2"/></svg><span>Statistici</span>
+          </a>
+          <a href="./predictii.html" aria-label="Predicții" aria-current="page">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Zm7 13 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg><span>Predicții</span>
+          </a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="predictii-main">
+      <section class="romania-stage-wrap" aria-label="Hartă interactivă a României">
+        <div id="romania-3d-canvas" class="romania-3d-canvas"></div>
+
+        <!-- Loading indicator -->
+        <div id="map3d-loading" class="map3d-loading">
+          <span class="spinner"></span>
+          <span>Se încarcă harta României...</span>
+        </div>
+
+        <!-- Top-left instruction / active county HUD -->
+        <div class="map3d-hud">
+          <div id="map3d-hint" class="map3d-pill">
+            Apasă pe un județ pentru vizualizare 3D
+          </div>
+          <div id="map3d-active-bar" class="map3d-active-bar" hidden>
+            <div class="map3d-active-top">
+              <button type="button" id="btn-back-map" class="btn btn-secondary btn-sm">
+                ← Înapoi la România
+              </button>
+              <span id="map3d-county-name" class="map3d-county-name">Județ</span>
+              <span class="map3d-drag-tip">Trage pentru a roti 3D</span>
+            </div>
+            <div id="map3d-county-meta" class="map3d-county-meta" hidden></div>
+          </div>
+        </div>
+
+        <!-- County Future Prediction Box (visible when a county is selected) -->
+        <aside
+          id="county-forecast-card"
+          class="forecast3d-card"
+          aria-label="Predicții de viitor pentru județul selectat"
+          hidden
+        >
+          <div class="forecast3d-head">
+            <div>
+              <span class="forecast3d-eyebrow">Predicții · Eurostat OLS</span>
+              <h2 id="forecast3d-title" class="forecast3d-title">Județ</h2>
+            </div>
+            <span id="forecast3d-badge" class="forecast3d-badge">Referință 2026</span>
+          </div>
+
+          <div class="forecast3d-controls">
+            <div class="forecast3d-year-row">
+              <label for="forecast3d-year-select">An prognoză</label>
+              <select id="forecast3d-year-select" aria-label="Selectează anul predicției">
+                <option value="2026">2026 (Referință)</option>
+                <option value="2027">2027</option>
+                <option value="2028">2028</option>
+                <option value="2029">2029</option>
+                <option value="2030">2030</option>
+                <option value="2032">2032</option>
+                <option value="2035">2035</option>
+              </select>
+            </div>
+
+            <div class="forecast3d-year-pills" id="forecast3d-year-pills" role="group" aria-label="Selectare rapidă an">
+              <button type="button" class="year-pill active" data-year="2026">2026</button>
+              <button type="button" class="year-pill" data-year="2027">2027</button>
+              <button type="button" class="year-pill" data-year="2028">2028</button>
+              <button type="button" class="year-pill" data-year="2029">2029</button>
+              <button type="button" class="year-pill" data-year="2030">2030</button>
+              <button type="button" class="year-pill" data-year="2035">2035</button>
+            </div>
+
+            <div class="forecast3d-scenarios" id="forecast3d-scenarios" role="group" aria-label="Scenariu prognoză">
+              <button type="button" class="scenario-pill active" data-scenario="ols">OLS Eurostat</button>
+              <button type="button" class="scenario-pill" data-scenario="intens">Tăieri intense</button>
+              <button type="button" class="scenario-pill" data-scenario="regenerare">Regenerare</button>
+            </div>
+          </div>
+
+          <div class="forecast3d-metrics">
+            <div class="forecast3d-metric">
+              <span>Volum estimat județ</span>
+              <strong id="forecast3d-county-vol">—</strong>
+            </div>
+            <div class="forecast3d-metric">
+              <span>Copaci 3D vs 2026</span>
+              <strong id="forecast3d-tree-delta">—</strong>
+            </div>
+            <div class="forecast3d-metric">
+              <span>Camioane lemne</span>
+              <strong id="forecast3d-truck-load">—</strong>
+            </div>
+          </div>
+
+          <div class="forecast3d-chart-wrap">
+            <div class="forecast3d-chart-head">
+              <span>Regresie OLS România (Eurostat)</span>
+              <span id="forecast3d-national-val">—</span>
+            </div>
+            <svg
+              id="forecast3d-sparkline"
+              class="forecast3d-sparkline"
+              viewBox="0 0 300 108"
+              role="img"
+              aria-label="Grafic regresie liniară Eurostat"
+            ></svg>
+            <div class="forecast3d-meta-row">
+              <span id="forecast3d-r2">R²: —</span>
+              <span id="forecast3d-slope">Tendință: —</span>
+            </div>
+          </div>
+
+          <p id="forecast3d-note" class="forecast3d-note">
+            Model linear OLS din seria Eurostat (for_remov) calibrat pe fondul forestier al județului.
+          </p>
+        </aside>
+
+        <!-- Hover county tooltip -->
+        <div id="map3d-tooltip" class="map3d-tooltip" hidden></div>
+      </section>
+    </main>
+  </body>
+</html>

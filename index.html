@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#DAD2BC" />
+    <meta name="description" content="O privire clară asupra tăierilor prevăzute în 2026 și a suprapunerii lor cu zonele protejate din România." />
+    <title>Green Eye — tăieri și zone protejate</title>
+    <link rel="icon" type="image/svg+xml" href="./assets/icons/favicon.svg" />
+    <link rel="stylesheet" href="./css/global.css" />
+    <link rel="stylesheet" href="./css/index.css" />
+    <script>document.documentElement.classList.add("js");</script>
+    <script defer src="./js/green-eye.js"></script>
+    <script defer src="./js/app.js"></script>
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main">Sari la conținut</a>
+    <header class="site-header home-header" aria-hidden="true">
+      <span class="green-eye-wordmark">Green Eye</span>
+    </header>
+    <div class="home-identity" data-home-identity role="group" aria-label="Green Eye — Pădurile, sub ochii noștri.">
+      <nav class="page-nav home-identity__nav" aria-label="Navigare principală">
+        <a href="./index.html" aria-label="Acasă" aria-current="page">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10Z"/></svg><span>Acasă</span>
+        </a>
+        <a href="./statistici.html" aria-label="Statistici">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 19V10m6 9V5m6 14v-7m6 7H2"/></svg><span>Statistici</span>
+        </a>
+        <a href="./predictii.html" aria-label="Predicții">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m12 3 1.7 5.3L19 10l-5.3 1.7L12 17l-1.7-5.3L5 10l5.3-1.7L12 3Zm7 13 .7 2.3L22 19l-2.3.7L19 22l-.7-2.3L16 19l2.3-.7L19 16Z"/></svg><span>Predicții</span>
+        </a>
+      </nav>
+      <span class="home-identity__mark" data-home-eye data-green-eye data-state="closed" data-gaze="0" aria-hidden="true">
+        <svg class="brand__eye" data-eye-sprite viewBox="547.6 155 517.6 430" preserveAspectRatio="xMidYMid slice" focusable="false">
+          <image href="./assets/green-eye-positions.png" x="0" y="0" width="2688" height="1512" preserveAspectRatio="none" />
+        </svg>
+      </span>
+      <div class="home-identity__copy">
+        <h1 class="home-identity__name">Green Eye</h1>
+        <p class="home-identity__motto">Pădurile, sub ochii noștri.</p>
+      </div>
+    </div>
+    <main id="main">
+      <section class="hero hero--photo" aria-hidden="true"></section>
+      <section class="project-intro" aria-labelledby="hero-title">
+        <div class="project-intro__background" aria-hidden="true">
+          <img src="./assets/mature-forest-dim-light-2.jpg" width="3872" height="2592" alt="" decoding="async" />
+        </div>
+        <div class="project-intro__copy">
+          <h2 id="hero-title">Unde ajung tăierile prevăzute în <span>2026?</span></h2>
+          <p class="hero__lead">Urmărim APV-urile și zonele protejate pe aceeași hartă, ca jurnaliștii, ONG-urile de mediu și administratorii ariilor protejate să poată vedea mai ușor ce se suprapune și ce rămâne necunoscut.</p>
+          <div class="button-row">
+            <a class="button button--primary" href="./statistici.html#harta">Explorează harta <span aria-hidden="true">↗</span></a>
+            <a class="button button--quiet" href="./statistici.html#statistici">Vezi imaginea de ansamblu <span aria-hidden="true">→</span></a>
+          </div>
+          <p class="source-note"><span class="source-note__line" aria-hidden="true"></span> Datele hackathonului · 161.572 APV-uri pentru 2026</p>
+        </div>
+      <div class="project-intro__photos" aria-hidden="true">
+          <img
+            class="hero__photo-secondary hero__photo-secondary--one"
+            src="./assets/forest-clearcut-web.jpg"
+            width="2923"
+            height="4384"
+            alt="" loading="lazy"
+            decoding="async"
+          />
+          <img
+            class="hero__photo-secondary hero__photo-secondary--two"
+            src="./assets/forest-road-logs.avif"
+            width="960"
+            height="648"
+            alt="" loading="lazy"
+            decoding="async"
+          />
+        </div>
+      </section>
+      <section class="overview-section section-shell" aria-labelledby="overview-title">
+        <header class="section-heading">
+          <p class="eyebrow">Pe scurt</p>
+          <h2 id="overview-title">Datele arată și limita verificării</h2>
+          <p>Înțelegerea acoperirii este la fel de importantă ca volumul tăierilor.</p>
+        </header>
+        <div class="overview-grid">
+          <article class="metric-card metric-card--featured">
+            <span class="metric-card__label">APV-uri în setul național</span>
+            <strong class="metric-card__value">161.572</strong>
+            <p>Acte de punere în valoare pentru tăierile prevăzute în 2026.</p>
+            <span class="metric-card__marker" aria-hidden="true">01</span>
+          </article>
+          <article class="metric-card">
+            <span class="metric-card__label">Pot fi suprapuse pe hartă</span>
+            <strong class="metric-card__value">25.573</strong>
+            <p>APV-uri din pădurile statului, cu conturul unităților amenajistice.</p>
+            <span class="metric-card__marker" aria-hidden="true">02</span>
+          </article>
+          <article class="metric-card metric-card--muted">
+            <span class="metric-card__label">Fără contur localizabil</span>
+            <strong class="metric-card__value">135.999</strong>
+            <p>Restul APV-urilor sunt raportate la nivel de ocol silvic.</p>
+            <span class="metric-card__marker" aria-hidden="true">03</span>
+          </article>
+        </div>
+      </section>
+
+      <section class="field-notes section-shell" aria-labelledby="field-notes-title">
+        <header class="section-heading section-heading--left">
+          <p class="eyebrow">Pădurea în imagini</p>
+          <h2 id="field-notes-title">Mai mult decât un set de date</h2>
+          <p>Peisaje, puieți și grija pentru pădurile de mâine.</p>
+        </header>
+        <div class="field-gallery">
+          <figure class="field-photo field-photo--forest">
+            <img src="./assets/forest-sunlight.jpg" width="1100" height="1467" alt="Lumina pătrunde printre copacii unei păduri mature." loading="lazy" decoding="async" />
+          </figure>
+          <figure class="field-photo field-photo--hands">
+            <img src="./assets/seedlings-in-hands.jpg" width="1000" height="1500" alt="Mâini care țin puieți tineri, pregătiți pentru plantare." loading="lazy" decoding="async" />
+          </figure>
+          <figure class="field-photo field-photo--planting">
+            <img src="./assets/community-planting.jpg" width="1600" height="1060" alt="Plantarea unui puiet într-o zonă împădurită." loading="lazy" decoding="async" />
+          </figure>
+        </div>
+      </section>
+      <section class="limit-section section-shell" aria-labelledby="limit-title">
+        <header>
+          <p class="eyebrow">Transparență asupra datelor</p>
+          <h2 id="limit-title">O hartă exactă pentru o parte din imagine</h2>
+        </header>
+        <div class="limit-section__copy">
+          <p>Pentru 25.573 dintre cele 161.572 de APV-uri din 2026, avem conturul parcelei pe hartă. Poți vedea dacă parcela se suprapune cu o arie protejată și ce parte din suprafața ei se află acolo.</p>
+          <p>Pentru celelalte 135.999 de APV-uri, datele publice indică doar ocolul silvic, pentru a proteja identitatea proprietarilor. Fără conturul parcelei, nu putem verifica suprapunerea. Chiar și în zonele unde harta pare goală pot exista tăieri planificate.</p>
+          <a class="text-link" href="./statistici.html#statistici">Vezi distribuția și acoperirea <span aria-hidden="true">→</span></a>
+        </div>
+      </section>
+
+      <section class="glossary-section section-shell" aria-labelledby="glossary-title">
+        <header class="section-heading section-heading--left">
+          <p class="eyebrow">Ghid de lectură</p>
+          <h2 id="glossary-title">Termeni forestieri, pe înțeles</h2>
+          <p>Deschide termenii de care ai nevoie. Definițiile urmează documentația datelor ZebraHack.</p>
+        </header>
+        <div class="glossary-list">
+          <div class="glossary-column">
+            <details class="glossary-item">
+              <summary><span>APV</span></summary>
+              <p>Act de punere în valoare: documentul întocmit înaintea unei tăieri, care descrie volumul și arborii prevăzuți pentru recoltare.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Ocol silvic</span></summary>
+              <p>Unitatea care administrează și păzește pădurile dintr-o anumită zonă.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Natura 2000</span></summary>
+              <p>Rețeaua europeană de situri protejate pentru habitate, specii și păsări. Activitățile sunt posibile în anumite condiții.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Păduri virgine</span></summary>
+              <p>Păduri neatinse sau foarte puțin influențate de om, înscrise într-un catalog național.</p>
+            </details>
+          </div>
+          <div class="glossary-column">
+            <details class="glossary-item">
+              <summary><span>Fel de tăiere</span></summary>
+              <p>Tipul lucrării silvice, de exemplu tăiere de regenerare, răritură, igienă, conservare sau produse accidentale.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Unitate amenajistică</span></summary>
+              <p>O parcelă de pădure din planul de gospodărire silvică. Contururile acestor parcele ajută la localizarea unei părți dintre APV-uri.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Zonarea parcurilor</span></summary>
+              <p>Împărțirea parcurilor în zone cu niveluri diferite de protecție și de activități permise.</p>
+            </details>
+            <details class="glossary-item">
+              <summary><span>Restricții</span></summary>
+              <p>Reguli orientative asociate tipurilor de zone protejate și lucrărilor silvice. Nu înlocuiesc evaluarea juridică.</p>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="closing-cta section-shell" aria-labelledby="closing-title">
+        <div>
+          <p class="eyebrow">Explorează datele</p>
+          <h2 id="closing-title">Începe cu zona care te interesează.</h2>
+        </div>
+        <a class="button button--light" href="./statistici.html#harta">Deschide harta <span aria-hidden="true">↗</span></a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__inner">
+        <span>© 2026 · <strong class="site-footer__brand">Green Eye</strong></span>
+        <a href="https://zebrahack.iqnox.tech/challenges/taieri-zone-protejate/">Sursa și descrierea provocării ↗</a>
+      </div>
+      <p class="legal-note"><strong>Notă importantă:</strong> regulile afișate pentru zonele protejate sunt orientative și nu au valoare juridică.</p>
+    </footer>
+  </body>
+</html>
